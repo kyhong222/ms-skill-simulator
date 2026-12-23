@@ -1,6 +1,6 @@
 # MS Skill Simulator
 
-메이플랜드 스킬 트리 시뮬레이터 — 모험가 12개 4차 직업 + 시그너스 5개 + 배틀메이지의 스킬 포인트 배분을 계획하는 웹앱 (React 19 + TypeScript + Vite + Tailwind CSS)
+메이플랜드 스킬 트리 시뮬레이터 — 모험가 12개 4차 직업 + 시그너스 5개 + 아란 + 배틀메이지의 스킬 포인트 배분을 계획하는 웹앱 (React 19 + TypeScript + Vite + Tailwind CSS)
 
 코드 주석·커밋 메시지·UI는 모두 한국어다. 새 코드도 같은 톤을 유지할 것.
 
@@ -108,6 +108,7 @@ scripts/                             # 스킬북 JSON 생성 도구 (수동 실�
 ├── data/battlemage-t12137.txt       # KMST 원문 보존본 (참고용, 생성에 미사용)
 ├── lib/gif2png.mjs                  # GIF→PNG 변환 (무의존)
 ├── gen-cygnus.mjs                   # 시그너스 생성 (maplestory.io GMS v72)
+├── gen-aran.mjs                     # 아란 생성 (maplestory.io GMS v77, 실패 시 v80)
 └── gen-battlemage.mjs               # 배틀메이지 생성 (원본 텍스트 + 인벤 아이콘)
 src/
 ├── components/
@@ -190,8 +191,9 @@ src/
 - 3차: 111/121/131, 211/221/231, 311/321, 411/421, 511/521
 - 4차: 112/122/132, 212/222/232, 312/322, 412/422, 512/522
 - 시그너스: 1100~1511 (4차 없음, 3차가 최종)
+- 영웅: 아란 2100/2110/2111/2112 (4차까지, 전사 열 아래 배치. SP는 모험가와 같은 공유형)
 - 레지스탕스: 배틀메이지 3200/3210/3211/3212 (4차까지)
-- 선택 가능한 직업: 18개 — 모험가 4차 12개 + 시그너스 3차 5개 + 배틀메이지 1개 (`selectableJobs`)
+- 선택 가능한 직업: 19개 — 모험가 4차 12개 + 시그너스 3차 5개 + 아란 1개 + 배틀메이지 1개 (`selectableJobs`)
 - `subJobs[최종ID]` → `[1차, 2차, 3차, 4차]` ID 배열 (시그너스는 3개)
 
 ### 스킬 포인트 계산 (`useSkillTree.ts:calculateSkillPoints`)
@@ -227,7 +229,7 @@ src/
 
 ### 모바일 UI (< 768px)
 - **직업 선택** (`JobSelector.tsx`): 그룹 블록 2열 그리드 (`grid grid-cols-2 md:flex`),
-  시그너스·레지스탕스는 각각 `md:hidden` 제목이 붙은 별도 섹션 + 2열 그리드. 데스크톱은 가로 스크롤 없이 화면 폭에 맞춘 5열
+  시그너스·영웅·레지스탕스는 각각 `md:hidden` 제목이 붙은 별도 섹션 + 2열 그리드 (`extraSections` 배열 하나로 렌더링). 데스크톱은 가로 스크롤 없이 화면 폭에 맞춘 5열
 - **패치 노트**: 모바일 기본 접힘 (`isPatchOpen`, 목록에 `hidden md:block`). 내용은 `PATCH_NOTES` 상수 배열
 - 스킬 브랜치를 세로로 스택 (`SkillTree.tsx`: 모바일 `flex-col`, `md` 2열, `xl` 4열)
 - 브랜치 헤더 전체가 접기/펼치기 토글 (`SkillBranch.tsx`의 `isCollapsed`, 기본값 펼침)
@@ -278,7 +280,14 @@ src/
 ## 자주 수정하는 영역
 
 - **스킬 데이터 JSON** (`src/data/skillbooks/*.json`): 패치 반영 시 수치 변경
-  (배틀메이지 32xx.json은 예외 — `scripts/data/battlemage-mapleland.txt`를 고치고 생성 스크립트를 다시 돌릴 것)
+  (배틀메이지 32xx.json은 예외 — `scripts/data/battlemage-mapleland.txt`를 고치고 생성 스크립트를 다시 돌릴 것.
+  아란 21xx.json은 `scripts/gen-aran.mjs`로 만든다 — 직접 고치면 재생성 시 덮어써지므로 수정분은 스크립트에 반영할 것)
+
+### 아란 데이터 (영웅)
+- `node scripts/gen-aran.mjs` — GMS v77을 받고, 실패한 스킬북만 v80으로 폴백. 둘 다 실패하거나 검증이 하나라도 어긋나면 파일을 쓰지 않는다
+- API에 레벨별 문장(detail)이 없어 `AUTHORED`에 전부 직접 작성. 형식은 출시 직전 KMS 툴팁 정리글을 따랐고 숫자는 API 값(출처는 스크립트 상단 주석)
+- 풀 스윙·오버 스윙은 수치가 "(hidden) … - 더블/트리플 스윙" 숨김 스킬에 있다 → 숨김 스킬은 빼고 `ds*`/`ts*` 키로 합친다
+- 하이 디펜스·콤보 배리어의 `x`(995→850 등)는 `SkillToolTipPostfix`가 아킬레스와 같은 `(1000-x)/10`으로 변환
 - **SkillToolTipPostfix.tsx**: 새 특수 스킬 추가 또는 후처리 로직 수정
 - **JobSelector.tsx**: 패치 노트/변경 이력 (파일 상단 `PATCH_NOTES` 배열에 문자열 추가)
 - **useSkillBranch.ts**: 스킬 레벨 증감 로직, 활성화 검증

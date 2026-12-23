@@ -1,6 +1,13 @@
 import { useState } from "react";
 import type { IJob } from "../../types/job";
-import { groupedJobs, cygnusByGroup, resistanceByGroup } from "../../data/jobs";
+import { groupedJobs, cygnusByGroup, heroByGroup, resistanceByGroup } from "../../data/jobs";
+
+// 모험가 아래에 놓는 직업군 줄 (위에서부터 순서대로). 각 직업은 대응하는 모험가 열에 배치된다
+const extraSections: { title: string; byGroup: Record<string, IJob> }[] = [
+  { title: "시그너스 기사단", byGroup: cygnusByGroup },
+  { title: "영웅", byGroup: heroByGroup },
+  { title: "레지스탕스", byGroup: resistanceByGroup },
+];
 
 // 패치 이력 (신규 항목은 아래에 추가)
 const PATCH_NOTES = [
@@ -21,6 +28,7 @@ const PATCH_NOTES = [
   "26.11.06  상단 헤더 추가, 다크 모드 지원",
   "26.11.08  바이퍼 드래곤 스트라이크, 피스트 변경점 적용",
   "26.11.12  바이퍼 데몰리션 변경점 적용",
+  "26.12.24  영웅 아란 스킬 추가",
 ];
 
 export default function JobSelector({ onSelect }: { onSelect?: (job: IJob) => void }) {
@@ -68,35 +76,24 @@ export default function JobSelector({ onSelect }: { onSelect?: (job: IJob) => vo
             ))}
           </div>
 
-          {/* 구분선 */}
-          <hr className="my-5 border-t border-gray-300 dark:border-gray-700 md:my-6" />
+          {/* 시그너스·영웅·레지스탕스 직업군 (하단, 데스크톱은 각 모험가 열에 대응) */}
+          {extraSections.map(({ title, byGroup }) => (
+            <div key={title}>
+              {/* 구분선 */}
+              <hr className="my-5 border-t border-gray-300 dark:border-gray-700 md:my-6" />
 
-          {/* 시그너스 직업군 (하단, 데스크톱은 각 모험가 열에 대응) */}
-          <h2 className="text-base font-semibold mb-2 text-center md:hidden">시그너스 기사단</h2>
-          <div className="grid grid-cols-2 items-start gap-x-3 gap-y-2 md:flex md:justify-center md:gap-3 xl:gap-8">
-            {groupNames.map((groupName) => (
-              <div key={groupName} className="w-full min-w-0 md:flex-1 md:max-w-[160px] lg:w-[160px] lg:flex-none">
-                <ul className="flex flex-col gap-2 md:gap-4">
-                  {cygnusByGroup[groupName] && renderJob(cygnusByGroup[groupName])}
-                </ul>
+              <h2 className="text-base font-semibold mb-2 text-center md:hidden">{title}</h2>
+              <div className="grid grid-cols-2 items-start gap-x-3 gap-y-2 md:flex md:justify-center md:gap-3 xl:gap-8">
+                {groupNames.map((groupName) => (
+                  <div key={groupName} className="w-full min-w-0 md:flex-1 md:max-w-[160px] lg:w-[160px] lg:flex-none">
+                    <ul className="flex flex-col gap-2 md:gap-4">
+                      {byGroup[groupName] && renderJob(byGroup[groupName])}
+                    </ul>
+                  </div>
+                ))}
               </div>
-            ))}
-          </div>
-
-          {/* 구분선 */}
-          <hr className="my-5 border-t border-gray-300 dark:border-gray-700 md:my-6" />
-
-          {/* 레지스탕스 직업군 (하단, 데스크톱은 각 모험가 열에 대응) */}
-          <h2 className="text-base font-semibold mb-2 text-center md:hidden">레지스탕스</h2>
-          <div className="grid grid-cols-2 items-start gap-x-3 gap-y-2 md:flex md:justify-center md:gap-3 xl:gap-8">
-            {groupNames.map((groupName) => (
-              <div key={groupName} className="w-full min-w-0 md:flex-1 md:max-w-[160px] lg:w-[160px] lg:flex-none">
-                <ul className="flex flex-col gap-2 md:gap-4">
-                  {resistanceByGroup[groupName] && renderJob(resistanceByGroup[groupName])}
-                </ul>
-              </div>
-            ))}
-          </div>
+            </div>
+          ))}
         </div>
       </div>
 
