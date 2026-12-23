@@ -60,6 +60,12 @@ export const jobs: IJob[] = [
   { id: 1510, name: "Thunder Breaker (2nd)", koname: "스트라이커" },
   { id: 1511, name: "Thunder Breaker (3rd)", koname: "스트라이커" },
 
+  // 영웅 (현재 아란만 지원. 전 차수 동일 직업명)
+  { id: 2100, name: "Aran (1st)", koname: "아란" },
+  { id: 2110, name: "Aran (2nd)", koname: "아란" },
+  { id: 2111, name: "Aran (3rd)", koname: "아란" },
+  { id: 2112, name: "Aran (4th)", koname: "아란" },
+
   // 레지스탕스 (현재 배틀메이지만 지원. 전 차수 동일 직업명)
   { id: 3200, name: "Battle Mage (1st)", koname: "배틀메이지" },
   { id: 3210, name: "Battle Mage (2nd)", koname: "배틀메이지" },
@@ -69,10 +75,11 @@ export const jobs: IJob[] = [
 
 const findJob = (id: number): IJob => jobs.find((j) => j.id === id)!;
 
-// 선택 가능한 최종 직업 ID 목록 (모험가는 4차, 시그너스는 3차, 레지스탕스는 4차가 최종)
+// 선택 가능한 최종 직업 ID 목록 (모험가는 4차, 시그너스는 3차, 영웅·레지스탕스는 4차가 최종)
 const selectableJobIds = [
   112, 122, 132, 212, 222, 232, 312, 322, 412, 422, 512, 522,
   1111, 1211, 1311, 1411, 1511,
+  2112,
   3212,
 ];
 
@@ -102,6 +109,15 @@ const cygnusGroupDef: Record<string, number> = {
 
 export const cygnusByGroup: Record<string, IJob> = Object.fromEntries(
   Object.entries(cygnusGroupDef).map(([group, id]) => [group, findJob(id)])
+);
+
+// 모험가 직업군별 대응 영웅 직업 — 시그너스와 같은 방식으로 각 열 하단에 배치
+const heroGroupDef: Record<string, number> = {
+  전사: 2112,
+};
+
+export const heroByGroup: Record<string, IJob> = Object.fromEntries(
+  Object.entries(heroGroupDef).map(([group, id]) => [group, findJob(id)])
 );
 
 // 모험가 직업군별 대응 레지스탕스 직업 — 시그너스와 같은 방식으로 각 열 하단에 배치
@@ -188,6 +204,10 @@ export const subJobs: Record<number, number[]> = {
   1411: [1400, 1410, 1411],
   // 스트라이커
   1511: [1500, 1510, 1511],
+
+  // ── 영웅 (1~4차) ──
+  // 아란
+  2112: [2100, 2110, 2111, 2112],
 
   // ── 레지스탕스 (1~4차) ──
   // 배틀메이지

@@ -1,0 +1,1030 @@
+{
+  "icon": "iVBORw0KGgoAAAANSUhEUgAAABoAAAAeCAYAAAAy2w7YAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAB2ElEQVR4nO1W0XGDMAxV7rKAO4JX8ApklXaFrMAKjFBW8AjxCNEI9QipJBDI1E1CQ3r96MsRDJb99GRheQ8zLvAc7PhPiS7vpzMkROj7HrzzEJowWWJK4MPwnGIq+mo2Ajfc2sOBBeyY6HI6f8Bb20HOSCMQ5MdtRc7ihLaxN33WhsgsfNNMbVF0JBV3w7m7TVM3zdvs4QYChQMxg/cDAXvtKLT6rGAbi4ysbn4nRK8kse1WqLoTjtQr1U1FDOt9MAuuKpbqarhONC4wh2pJyiScPLbv50QrsHSgSsSpW+sUZB44p21amFGyQ5HVuUyKgug3IEQxJtgM/J1VVN1W9M3Atdg2dFccepyIJ3ePfkcb4p/obxK50HBJLokaKhWZ9in9dL33cslWb9LWjRmWF6ms7xHnPcrWKCFqgoe+64qBKCX9AZCT9rsSIiVhVWJQQ4Zi4+U5+FzBB5nl+ULvGOdiWoSOi1oIdaIhCgG0POt8SA0aVYZybHc1IkXCr9sIZp28vsXkcV24e2pDaTsRxRjpvEaqTFmWgaxDE6Ky1bATbizvYmPGc75p+JhohylePKViezzOM9hJ1+7eFYdUkZDBc3CgK9k1eoFhtbeGHPAsUR5fbg2J+yekOekOrYuljQAAAABJRU5ErkJggg==",
+  "job": {
+    "id": 2110,
+    "name": "Aran (2nd)"
+  },
+  "skills": [
+    {
+      "masterLevel": 20,
+      "icon": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAC+0lEQVR4nL2XjbWiMBCF4zk2QAtsCVgCloAlYAmhBFIClCAlSAlawqYFSnBzAzOEkIDue8fZw+ILYebLnckPR7G0l/iOHeiHC/B6PP5+Jfrp9OdFEARgg7dt++vBnlrz7yxN7f12u4nL5WIhjhT8WlW7ztIk2e2jh2HV1tTS+FcM82w1Q3AKQOfSukbk71g2QZIvG/x6FU3TWAjfHwO4L7jmkn9qHPxmgl9mCPjLRbYEcBVQ3bBwQiC+c9/cPhS8vtViMP9wdyHIVgqQ6X6sCSXq2aF5kQK7kDBZzPVBwWUjxeDUBP6mdOgp3mYN3O93cT6fGQSOKTABwtK8XgVPy1R0z26lEtqtMnUdVoBGiYAIDoi+74VSlW2jwGjvui46dXU7DSYfb2VRiva67ssAq5xOiiamqiGjlNJClGVpLwTOsmzRl30Zie1gzEgHPQSfUWoYQPVOrvLEXhjx6XTi0QKiKAp+2Upd1LYvFRbdaUBDYF1AH1kWSwCY7paFB0MApOLxeIhqWqzglEe/Y5TrmPmbkQ2EUbsGyRF8TIOywUOjD1ko75sAMEiOaYKLJEzNLEFwghjroOLZEYKgfL8HsL/MWwikA8FpHiNtKllDbKkSBkCAciw6pCGd1mtXBVQ++mDksHkqGohyCfHu/nHceogpCBDtLVCA0CYonuvIPuEualu7KAPIzOT4qRcqEIRvtu/UD+nI81z0ARVge0owAM4DjZkyIYg04IQgIP8WxJ4SixQwhHkplTVPRwKhKarMM2mgLIT53SoPQr6vxKoGfAiYvy6s+voQag0RU+LoN+JIRY5hLshPIUJKMIB/lqMzYrOzlP6vEsETkWvz9rx/WF1AmKutPIg6vloygL9ruXkKnXQ/gqjiEAyQbCwW2c5x3C2wTyFmBURklJHmLVXegVidCZPYbhRpjqni1g4g2ghEMfUHwAHfavg6Uu3GDvYDJXyIzLxjvorQ5UAKWAh8Lv22af2059Jcjkc0HGYoOP5zV8LD9MH4DePP83/4g1C8Qh8F7QAAAABJRU5ErkJggg==",
+      "iconDisabled": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAA7EAAAOxAGVKw4bAAACWUlEQVR4nL2XjbEBQRCET9UlIAUpEAIhEAIhEAIhEAIhEAIpSEEIXvWV3uqdnd09jzJV3nl7Z+abntmfa5vYns1vbMAvCvC8Xq8/iT6ZTJ6EIEAX/HA4fD3Y/X4P30ejUXc9Ho/NYrHoIFoG32w2VWfD4bD6zOPxSMa2223nnzBIlBChBKBTWjWS9zFC0heD82r9BQD9gZqSv2sMut/vm9VqlSgRAagCl8slckIQ69yaPqOZoyyeEhGAzVIhrEPv/nQ6TZ5dr9dRT+B/+mC8Yg+8GiVyzMAK4AUfj8cJJAzjuL9cLn0FNEsEBwQccYrSKcZPp1P38ex2u3VXNuV8PneneQDwakoHkBHEcABH/I5sPADtG6sq7yUlsJJS1tlsFrJFYACwrgjAZ9lYvOYS4jNJCSyEwqAU5/M5OAdALntraLyS2c2oC4Ss1ZA1u3q324VGstl7VlveW28QkqNG+FBuzBIEJwSgqICd27RSGYoAOQMEyoHgdtGyEH32lgQAckJ+lIHrtaqAjPEMM7dTMbfe9wawhinoLVCAQOa4n9sndLy0iwYAOlUVcj/WKYpywHKlqCkRALgCehCeE0JA/hJETYmoBB4EjCA6RXWxqkGUlEh6wELA7Lpgn/1EidYOouPttqu73ScQMKtEALBnuT5r+n8g7KyJzgNquj33sXeVSACsAlon76T7LYikBzyrHcdV1nchqntBLvuSKn0gkgNJznLZ58a9o50HwZ4DwADvarVXs28qwV21eb2aNYTA7vZtgyIIyCMYDjMMjj9agsHrhfEXFl7P/wCVTB7ihUHhmAAAAABJRU5ErkJggg==",
+      "iconMouseOver": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAA7EAAAOxAGVKw4bAAADIElEQVR4nL2XjZGyMBCGk5lrAErAEkgJZwlaAikBS5ASoAQoAUuAEqQEKYEvu7BxSQL43dzcO4NoWLNP9ifAl1hrEn8jSV84wNR1zz/xrtRpIggCQOdF1fy6s2EY7PckSfBc1q3Q1zNCfJFzfSsOJ4ui6NBmHEdvrLxnZv7KwlTVYCFsCoCO03IR+SciSJoLnCulRNd1COHOZwH4H7g4+f+KnLdTJ5R8Q8zzpWsAHgFVpXaSbgEiej65K25DzutXbdIy4FnF60isALxVVnOnqKUzuyWP5JhD4vWs95zfn6UYWE3Ab3WaIfph3I4A6fV6iTh+gwCEdVzJt2H23j7IedqlohnXUQPBONVEMAKwSnQUTegcIB6Ph7heJY6RYxhvmkZorU3leX5Er5aI1PMp/85FEfudZgFCOQVBVUNr1XWNEGVZiizLTCtVIk3T4H9odbBSQZn5Xl/zAFTDCu/S4wErllLa1QLE5XKxvY4O8gltqbDobBfkbwtok2WXNQCG8bbkO2K3hPucimmaxO12m+c0AHb1B3tTfs93r7s3I3QEq+aCsIPzPDd5LAp0jqs3cN1377UoVyjvYQC2Egg5FCUcFG7oEnBOEACltSnMcrIt6srN9z7ABwKIOI7RuW3ZDYi9qAQBcAuv5/BDGmi/5lGAlouMjb66rSjF2Yy3DOLT+8duBKAFQxsUQIwGAq5v3Sf4+N5d1AK06SDOQyKi9h2F4J/NzzYxtosdpAPrwgDBWOuk4igSFkDrQrRlLs6jgejWEKtJFh6EMHZaMYizxDEOcRSJVQpCECACoRZFJ9GAhwehfIi9SHg1YCGEgXjOjt19gaJgbY2dPjkQz88i8eUOQsXTxCAOEtImxMmHCEXCArjPcjAxiED2ZCFeBiJ2IF5bkQg8EXHZ27M+fljdhYh9CK7NCPA8hZ50fwvCq4GQjh7HeYFZCNMxWjoQkw+xGYEj7dlvQsg3hPdM+MlLB9eWPa+dPYj78LAAEt7V4O3oVnx2B+P6SSSS5gFvRWAiKQIIAa9Lv62+H8TdHGKZO0kT6xw++E4olxfGv5DdWv8BNhJWi8gAc0IAAAAASUVORK5CYII=",
+      "weapons": [
+        44
+      ],
+      "id": 21100000,
+      "soundPath": "Skill.img/21100000",
+      "description": {
+        "id": 21100000,
+        "desc": "폴암 계열 무기의 숙련도와 명중률을 상승시킨다. 이 기술은 폴암을 들었을 경우에만 적용된다.",
+        "name": "폴암 마스터리",
+        "bookName": "",
+        "detail": "폴암 계열 무기의 숙련도 #mastery%, 명중률 #x 상승"
+      },
+      "requiredSkillLevels": {
+        "21100001": 3
+      },
+      "levelProperties": [
+        {
+          "hs": "h1",
+          "mastery": "1",
+          "x": "1"
+        },
+        {
+          "hs": "h2",
+          "mastery": "1",
+          "x": "2"
+        },
+        {
+          "hs": "h3",
+          "mastery": "2",
+          "x": "3"
+        },
+        {
+          "hs": "h4",
+          "mastery": "2",
+          "x": "4"
+        },
+        {
+          "hs": "h5",
+          "mastery": "3",
+          "x": "5"
+        },
+        {
+          "hs": "h6",
+          "mastery": "3",
+          "x": "6"
+        },
+        {
+          "hs": "h7",
+          "mastery": "4",
+          "x": "7"
+        },
+        {
+          "hs": "h8",
+          "mastery": "4",
+          "x": "8"
+        },
+        {
+          "hs": "h9",
+          "mastery": "5",
+          "x": "9"
+        },
+        {
+          "hs": "h10",
+          "mastery": "5",
+          "x": "10"
+        },
+        {
+          "hs": "h11",
+          "mastery": "6",
+          "x": "11"
+        },
+        {
+          "hs": "h12",
+          "mastery": "6",
+          "x": "12"
+        },
+        {
+          "hs": "h13",
+          "mastery": "7",
+          "x": "13"
+        },
+        {
+          "hs": "h14",
+          "mastery": "7",
+          "x": "14"
+        },
+        {
+          "hs": "h15",
+          "mastery": "8",
+          "x": "15"
+        },
+        {
+          "hs": "h16",
+          "mastery": "8",
+          "x": "16"
+        },
+        {
+          "hs": "h17",
+          "mastery": "9",
+          "x": "17"
+        },
+        {
+          "hs": "h18",
+          "mastery": "9",
+          "x": "18"
+        },
+        {
+          "hs": "h19",
+          "mastery": "10",
+          "x": "19"
+        },
+        {
+          "hs": "h20",
+          "mastery": "10",
+          "x": "20"
+        }
+      ]
+    },
+    {
+      "masterLevel": 20,
+      "icon": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAD3ElEQVR4nL2X7XGjMBCGlZk0QAtcCbgEuQS5BCgBl2BKgBJMCVEJVglHC5SQ7LvSyhKIOPmTnbk5WQi9z34p4l3l9qn+xt5kkAJ8Ph7//0T9dPr3KRACwOJNU2cLne3U6lY1TY5/96NWjR5/Lbguk99vtvz//X5Xl8uFId5/It7WtZqW5aUQ3hETUIiLcGM0j3WzRoj39GV5aSv+SiS+M3jIqq8zryF8ZBEAgk51cSzi+uND2fNZpetYpKkyGIizcIBIvY6QAaaqW/zIAViwbZ7jIJ5aWg+yVtk1eo2I2OHMEM1o/DzE1LMOnuMqB+A8y+YF8RQsHUOYPQ3pEOFUPDWJjKpNDsCCIdRb8e0zpIRBdLXripKoWJoO633NzoFMuBt8jsbe7J6VovPKdmDbGkgN4m4eeHwJc/fe5Gsmm/0eW60mcStYq32dWJe3sE5avggQNx1H1XVdBAFEN3lyNw1xXdPeWHwernHO9Lco7Oz8XKtzR4oACDsEIQ4I5xwV3aC66imMeWutmme/OcSfa6dMuG1btdBBhvVb+zYCTNw0/CI2AYQxRvV9r4ZhUHVySH1QXQAmndNa8/uAqqqquH8EQN7XMEao7yEKp9MpegsI/MOGMEAg/Mj/Eo7q6/XK4adzisXX1e8KOIRfb478LALLpvAA3bQ9pwIeYnOEF5umnkoa0jmsEdAj7zMA8f7xeLDXqSHsEPdpmNgz8b7XdQy9eE8Hchb6I+93ERBDyBFSeCEhrPmknCIEoObpqgZFEBiTCD8bPASpRwjUguWCfJGCVwYIpAPiknMHiOqmND2TuTlAOAKFuDjBXVEZXrsD4B6vfNEhDTDZMCskCjs8l0hxK6L/SXChcWzFACGtF1sR9WLMHqBkR8UDCHiOEEvPp1GSosQfPOQenmMvcYTHJYCxpSjQWxIFKaJlcxtC23UUdqwzwRtHHlfUMWf8oSJvEfoZRXmjlqQ1KFo5FyxBS8fsIsCbq1uWijwsYZ3x6zjfAkEHVUNhx4FVgkD4BUKiUe6CBAImINKieAaAIgSNyxCj0vTbbgrzsAYEArY9F7J1P4agP2oJxGEKthAw5PvbdUcQFPppKEMsoTsiAG45ctFIL6GYGw9utemldDTjHuJ6DCH99byUotITiPgdkMyVLN6CSf43EBhnALjl8qU08X47dwQi1/EIQSlD4aHa+ThOIACAf2IAeMO3Gr6OWnXdfYxEiBfRyCDootqRoCtA2BAJ+irCa28SAYbA55K5GT6lEEA5rTCnwu94yvmYECGOaqH14wX9jqd0cYkr4TUeJuJZCjARPhj/wuLn+RdQhM1L31hQbwAAAABJRU5ErkJggg==",
+      "iconDisabled": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAA7EAAAOxAGVKw4bAAACw0lEQVR4nL2XgU0jMRBFNxIN0EJaICVACVBCWkhKCCVACVACKSFpIS1QAndvdW/17dgbQKeMFGUzO/Z/M/Z4szdDaV/DdWzhRQJ8HQ6Hq6ivVqsvIQQYxe/u7orA/X4/nE6n8YPd39+Pn5+a45kPe3t7G56enkaIm++Kf8cUEFZx/fi4RkuImxzsoDnxloj+FMqs56o2ASRpiu92u2G73Q4Zhy2XywJGIX0JU8cw9ng8ngPU14intapS7w8rsV6vJ9De/AVAfaMW701ihn4rnOJpVub29rYEyFLX4vU9rxGo17clqmXs2RLUws/Pz+P3ZrM5u9eqziWrwZoAKW6pPj8/m6ICaoC+v78XvsfHx0JMy5ZvAmhZbr75rXDdjoi/vr5OPvaCwr3W7QKQDZkrykQIZGXwZ+8j/vLyMsYK4j1gss0vAqRRLgZSTiDIAEBgcl0/Pj7G++kjlvFAueu7AEyY6235Hx4epmyByNKSqUC2JWOIAQRx5xS+PvKLCjix6w41g/jN2c03okyameIjVh/XxDhfL/sCQFJKSdZpQpAZYmRh9i6N4LZtlr6X/VkFNEpOSYESjOwQFSLPfSG4x1ICgbgQGTu7BJcMCLKsn3aWX58QgppEC6I4ihlI+VkGzAlzgszGzUn2VIFrW1GIS604W4He5sk/Fnn4WKU8EY11YxpjcgWAG8gquInqRzBx+InzZEMUIHxki98qeO1GBNqOOatADdGrio9ddzgGMEvhZq0hXMI8H7pHsRCYINmiCLQg3A8tiOygWYCESJCW/RaiuwQtiLmT7LcQdsME4JPPaw1f/s1Ky5b6KYRWVCAh5nz/A8LYCcDezOxrXw8kD6eEYLznghD12xUAC97VfC+sez4PjblqfBfCZ8bftyJCFlZghOCR23pipa/+35c97TUxbNzW3klxK6At/r0wXsOm1/M/mXPFX6dn+qoAAAAASUVORK5CYII=",
+      "iconMouseOver": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAA7EAAAOxAGVKw4bAAADzUlEQVR4nL2X4XGrMBCEj5k0gEtwSoASoARTAi4BlwAlmBLsEqAEKCEuAUrg3R6ckATEefmRm4kNstB+tzop4oPcmOhvItALG2Dquq8/UY/jz0khFEDEo+js9my5T0t0q+bbsuGP5Bcmjen8XbXydX80dM1Sgfj4iXjJt7efCLXBeq2gEF+EqUjkOk940AXiw3lYH/LE34po+5IoNV7WED4ICwAfgbk24hOLBJZoq+IeTLoIK4SdNVltuA8bM5ABsLN1xO2w68EMamWdLLUFiGERFjFaHTHXhQtQkjf4tC22XchlfDMdg5WxituhzkQeAARLtdoX93/jaxEvaLsq9kQ17OlYONyNyBKO61G+uzzcQk2/WIobMK8G7IB4fz3N1zS4INrnOTr33SWkW7u0LV3LaL6oX+74ubXidwHMoF3Hu9YKAggV7rOT6Rc9BhHvq2xtKx9GeHxWpj28FI7GLoAIsSDEAdH3PV3ZkTgcjDDa27al223eoiB+v9+lb13XjnCe5/R6vaS/H986IJlEkTyIwa8sXpYlFUVBVVXR+bx62TQNPZ9Ppy1JEnkeUGEY7g2/AmjRqQPqQsAVr9kCAtlgQESWZWI/5h8ZIuAI7L/QS8THcR4XcLA/93Z8xwG/8FBMEMBUDMMgg8NeDGoy5T6Ac9q4EfcKepT9BgAx8RIL7K2XA7ZDHNkDAJlJ9s1Aj/PI2fXSNmffUDK2jvVH2e8CIGA5LEUWaiGyg7hCCFR6ogwQl4uIyG+3dP6/3a8QqIWWC7J+NwXvAhBxHIu4znm/QBT8m2kDxL2hvq5EXJMYdyAMgBRdOBfdtOx0OqAOIBazGDJXp2Qp8n3VDRTW1lK8phQxROsvRUDkxRZgL46KBxDIHBbrmtftDy5hOswYnDEyx1iaiB0OAJZT/Fhd0CJSJ0y/hPs1cz9Mh8x9zIXLbWmayr3M+3WeivNl3jfMvsBTE56jfQd8iKMQCLb9Fp9WCHZl7CYpxA0E297WK8Rr3HFgDwKhILpEkT0AuggQE0O4TkRfk9TAdxC0TMdhDQhEM29I/r5AVml07OQG4vMA4rFCHE6BbzNCQWbxbWH+GCJbIaj1zwPIUufczpjbFGQT1qG045NRzIK3zx9CLM+th1L+Ky0IfQ+w23bDHMWD/4I45/6htFgOmlb2m7YjED2OexAQ9CEAIEVoORDgXQ1vRyV9bl5GFOKtGzsQ9Q4EivHC2V8zsS5QBwQC72znB5/huAFzpHsc2kjvn62rit90g9Nr7pPL/XoQvScX+QdFlrg6oBEsL4x/EWae/wHe1o3gKblchQAAAABJRU5ErkJggg==",
+      "weapons": [
+        44
+      ],
+      "id": 21100001,
+      "soundPath": "Skill.img/21100001",
+      "description": {
+        "id": 21100001,
+        "desc": "공격키를 세번 연타해 최대 12마리의 적에게 3단 공격을 가한다.",
+        "name": "트리플 스윙",
+        "bookName": "",
+        "detail": "MP #mpCon 소비하여 데미지 #damage%, #mobCount마리 공격"
+      },
+      "requiredSkillLevels": {
+        "21000002": 20
+      },
+      "levelProperties": [
+        {
+          "damage": "142",
+          "hs": "h1",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "6",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "144",
+          "hs": "h2",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "6",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "146",
+          "hs": "h3",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "6",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "148",
+          "hs": "h4",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "6",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "150",
+          "hs": "h5",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "6",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "152",
+          "hs": "h6",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "8",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "154",
+          "hs": "h7",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "8",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "156",
+          "hs": "h8",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "8",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "158",
+          "hs": "h9",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "8",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "160",
+          "hs": "h10",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "8",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "162",
+          "hs": "h11",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "10",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "164",
+          "hs": "h12",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "10",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "166",
+          "hs": "h13",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "10",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "168",
+          "hs": "h14",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "10",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "170",
+          "hs": "h15",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "10",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "172",
+          "hs": "h16",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "12",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "174",
+          "hs": "h17",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "12",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "176",
+          "hs": "h18",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "12",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "178",
+          "hs": "h19",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "12",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "180",
+          "hs": "h20",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "12",
+          "rb": "Point [ X=10, Y=10 ]"
+        }
+      ]
+    },
+    {
+      "masterLevel": 30,
+      "icon": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAA7EAAAOxAGVKw4bAAADT0lEQVR4nL1X4dGiMBCNMzZAC7GEWAJfCVAClnCW4JUgJZASpARSwkcLlODlJWyyCRG9P+6MmmDIe7v7dgNHkdpTfMcONOAEntP0+xX08/n0JBJEwIErJcOiedZhvBjjr62/bqznlwCyiftIpURlP1I24dr9PojLpXUkjhwcoFhI4DkwB20eccPc9I9O5qCDO4lE1zWiqgbRtu0zpKAEngP/+X2fonm+BnLLPIvxYookyI7pzSn4/wLnVkkp6rtISIhXBACKXHHwErAZWzGPi/XOfsySAqqKgVdC1pV4Z0kE9sD79rwB9A7JZA5i9DuP4i2JNAUF8BJwfVcuvK9svI4hAgg/SFI17BLglgMDVNXDZh3lnisfIsQcktoDTwhw7wH+CSg8JZI8FYuJcw6eV0BCgOzv6fSxtyS6AGZDDoHCmT2vdwm8KjmA8zC70K45DmsseELCkdwnEcvQqrbU3UrAqlPrPWk7xh6VxH9G5FYKf0JAddYjeSuCk7eUFlynLkfhB3h9q2MFZLnnZwsnEwjkZQUQ05uNHkrg5EAJ3N+js73jPGvFVxcFAkGoeVR4OrjK3X+jCeDcFnaCftQHAnjmNZVc3vlI8arrNpubvg9jubb5nEQgAM9IhFCxqiO4S4XNbyJGu9HMjmtSPD/Cm9sjrNfXnyKJQACekeBI5RQNbMRPOw6ee47N4TkHh2FOJIoRCLnUPvd5KhAFMoCXQu7X9eE/nJyOZNbUfJRUSqBkARxHsCWWC48LbENkPba9tcXOmhBwz23rGILrhiks8iWagpHAeMmR94stswi+b9sqsJ6SGOFF8UwolBaPBoGDjCOV7aEaW+palwlEMZogPifE9Yj1oFWx5h2RrOMttZ9T8wH4ywjwNCAScxeF6JrUWiEgAgJ75slrJuJYGV6cTUqA+jUnETx++BKkzljfoJO1I4pyh+PpwziA66uNwrBNAX8s5yQ4EefZg35jStwjN9MAgVHvoAi6sU3BbgRgJKhSjvNHL+dVT03Jr0fDcffXlasgAse6RW0jcMC72jRN9u1oPSbz41OUjTcnPucHFC9fikzfa7yaYXigCFgS5+cwlJsFdS0/fP+YFR5TsrV69ZrA8cWr4IB3NfEdC6/n/wAOK2p9bvdH9QAAAABJRU5ErkJggg==",
+      "iconDisabled": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAA7EAAAOxAGVKw4bAAACmElEQVR4nL2XXZHCQBCEQxUGsIAFkAASQAJYQAIWQAJIAAlgASu5a4ov1ZmdJfBCV92RbHane352Nhk3fbTNbzDiwgW0t9vtJ+zz+bxFBAKe5LPZrJt0v9+Lax97PB5Vgul02l3LJn/gcDg02+32KWLs5CLgNyN20v1+XxWw2+3ScURsNptmMpk06/W67VKQkUfiy+XSDEFrEKd1x+MxFQF6RRjJvyWOUCrkrYuoCvAIQJ4Rn8/n5nq9vq0ByBeLxaDwIgI18uVyWSVyIEy/EjokohAQyTNihTUSO1SEREDh13XcCakARyQW6Wq1KuaRe698FaHuh8h7Atx7yL8h9YjoOfdO/lEERP4NsZMr5Mo7BV3z+q2A2paT0egxOQYUHSKEIRGdAIU/624ZsSLEGofua8U5WAMyGidBjrekhXqhyNwB5sfce6Nynk5AVK4FIoj1kJHjQEbOmmi7EMAD1IokRsXT4VUuKO+Q18g+2gWQR68jcRRNXTjiGcDcVIAIKEJ54/mWIfIbDbqXcUznPvg//1MRvRogh3hDNGQohpL76LmeSbCTC6+XkHoEeMDWiqnwcOpZFnLm8UwnpxCbmtbrhaQnIAMLZcj3OGKzdwDAsR1tRRQREJQK74hZcyEivuXwnqP4ExQR8I4oL96dCS7cxyDnbSja0DjpKQR4MVJ83uV8XravvT3rOS8ktaLtCXCDMuSFyBFLxxsC4r2I2Rl43xOQ7dHYfOiMMupGskh4+nQNOXVSpMDbcDQY33b49XGvAcgYI4I48TYCvjDzDFIZQQw7gvyq4QjKv6KHPc2jbXsERvpW80+zeHzWED86fGsKcSt6Gl4iR0TgKeJ0OqVEdC28+hRxLl5Drn++C0b6Vmt+g+7z/A8u9VI5Z7WnEAAAAABJRU5ErkJggg==",
+      "iconMouseOver": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAA7EAAAOxAGVKw4bAAADAklEQVR4nL1XbXXrMAy1zxmBUtiDkEJIIawQ9iCkEBoIbxD6INQQaggrhUDIIkeyrxUl7f5U52yN86F7JV3JyZurbXSvMS8HSGC83b5fgr7f/xmFhBBI4E3zXu4aTuU4Rv4N5mVtuzMsmnb6a6qT/y5X9/d4SCTeKnDySjeKdwWMoLuNYg0e7jsz6eaUSXx+TKSYRCmBBa6Ad+MzEvGF3ORi2NskxGoRKvDfAi+MMn9TJNr6lkKAQKlWAG4CxwkocHT/60u7jxpcg1lWZ2AL/OgXgAn0rE5E9fuAhCJggBvAlNYU4ZodXc7AnH5XumGTQOWkBp5BLS3Mta+UP5b1FnhNAKM/+qdAKVIhWZUitKB8AF/Uy8jA4P3T0Yrosl+qd5iD2Yp6k8B6y3k1YBgQ9REUCbIHJKAEa9PNAO7KM5VFvhbc0oz01wSSU81gBs/R5rJ4mHIAfnGlA3TtqzleyBQCi0xNIL0lRANcArDAyfTOldatIiDO3ZhBllnxdXs5BiMLoYCjRajTc3OAwXXU3HLLyceK/+zcwr56AG/LuLcIpFoLJoko3zeXItUX95vkMBQSEiFu4R0E0XuTRCaQdOKVynMp8gvMElxHTs4p8k4JmtZCwsoAXaDplaZhB+BSCshmArdSTkbgci0yaT3UUpZMESqTBydHw8kQXoxu1WTbdhxMYw84yMBclzTDqZ0u8IA1zERg2HIS/b23h9EmAbZ5Q4IoLObwcprBMRtymcgQKe2jvU4jPNgEihh9EV9UWyxtQlbPk9372lnbl8gEHKwmAGWYxYhC9LlDEsFHGx2RJycSPXZGEudVEZB5jSQk4pEPeDLurgc3HALs+QYbLF/0BTwcpixMx3ddAnwtR0E6/bZDizaXJJNAXXSwaSWCMEcIfDMDyRkLimucQTKZwGT4ZB8gQ24eOAnMcQfxmuTQLDPg6Vtt/jo6lwdXvr2QTDWccI0bFLYjZ+Zr6oDpqygxkwwkEvTNVqy1j99XJiDasHIvt56A0z/sAs8fjK+wrKofNrd8a9cQiNwAAAAASUVORK5CYII=",
+      "weapons": [
+        44
+      ],
+      "id": 21100002,
+      "soundPath": "Skill.img/21100002",
+      "description": {
+        "id": 21100002,
+        "desc": "앞에 있는 적을 밀고 지나간다. 트리플 스윙 직후에만 발동 가능하다.\\n[발동 커맨드 : 트리플 스윙 + → + 공격키]",
+        "name": "파이널 차지",
+        "bookName": "",
+        "detail": "MP #mpCon 소비, 데미지 #damage%, 최대 #mobCount마리 공격"
+      },
+      "requiredSkillLevels": {
+        "21100001": 20
+      },
+      "levelProperties": [
+        {
+          "damage": "50",
+          "hs": "h1",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "5",
+          "mpCon": "10",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "51",
+          "hs": "h2",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "5",
+          "mpCon": "10",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "52",
+          "hs": "h3",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "5",
+          "mpCon": "10",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "53",
+          "hs": "h4",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "5",
+          "mpCon": "10",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "54",
+          "hs": "h5",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "6",
+          "mpCon": "10",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "55",
+          "hs": "h6",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "6",
+          "mpCon": "12",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "56",
+          "hs": "h7",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "6",
+          "mpCon": "12",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "57",
+          "hs": "h8",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "6",
+          "mpCon": "12",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "58",
+          "hs": "h9",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "7",
+          "mpCon": "12",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "59",
+          "hs": "h10",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "7",
+          "mpCon": "12",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "60",
+          "hs": "h11",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "7",
+          "mpCon": "14",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "61",
+          "hs": "h12",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "7",
+          "mpCon": "14",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "62",
+          "hs": "h13",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "8",
+          "mpCon": "14",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "63",
+          "hs": "h14",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "8",
+          "mpCon": "14",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "64",
+          "hs": "h15",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "8",
+          "mpCon": "14",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "65",
+          "hs": "h16",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "8",
+          "mpCon": "16",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "66",
+          "hs": "h17",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "9",
+          "mpCon": "16",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "67",
+          "hs": "h18",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "9",
+          "mpCon": "16",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "68",
+          "hs": "h19",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "9",
+          "mpCon": "16",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "70",
+          "hs": "h20",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "9",
+          "mpCon": "16",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "72",
+          "hs": "h21",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "10",
+          "mpCon": "18",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "74",
+          "hs": "h22",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "10",
+          "mpCon": "18",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "76",
+          "hs": "h23",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "10",
+          "mpCon": "18",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "78",
+          "hs": "h24",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "10",
+          "mpCon": "18",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "80",
+          "hs": "h25",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "11",
+          "mpCon": "18",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "82",
+          "hs": "h26",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "11",
+          "mpCon": "20",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "84",
+          "hs": "h27",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "11",
+          "mpCon": "20",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "86",
+          "hs": "h28",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "11",
+          "mpCon": "20",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "88",
+          "hs": "h29",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "12",
+          "mpCon": "20",
+          "rb": "Point [ X=0, Y=0 ]"
+        },
+        {
+          "damage": "90",
+          "hs": "h30",
+          "lt": "Point [ X=-250, Y=-50 ]",
+          "mobCount": "12",
+          "mpCon": "20",
+          "rb": "Point [ X=0, Y=0 ]"
+        }
+      ]
+    },
+    {
+      "masterLevel": 20,
+      "icon": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAA7EAAAOxAGVKw4bAAADAUlEQVR4nL2XjbGqMBCF15nbQFqIJWAJWgKUoCVoCd4SpAQpQUqAEkwLKcGXE9iQLD/ivPc8MwoEyPmybJbwQ6le9B1teCcGeDXN8yvuu932xRAM4M1tdZq8wVgb9q0hynJNOlPD+bY7jzbeX9LtdqfTqfAQP0vm0hg6P5rQVpeF3+6P9+T4nTRVdL/fqSiK18/UBZ8aS3NEqK3MKpgE4J2xaU8+xAi1zm4jcxhDsfm7xxIA2HzKmM2heNRsPvUI2Dg257yJ25IIwFwa+3Z7SUYcS5rL46lkjRUA5swhpa70TjIyc/kxC3C87+l/ScJBVVWlANa48OiL318zYn+PvfwFVjYAKFWSqVx2cxDegEhjwOOntPK/TxQiUJctUYlwZSOQJbG5KR2Au09p+xFEMguuzyddtlvKau06UwFkrkNTG5+8traUPx5UHQ6EPFf9fWhHPzR1u5oAiCEQDQmSjrozgGCOOoEtBBBu530PsgaAISAGwU+poQPd77MhzFEneBu3S6igowDAs4fhuclD8jHIkrgScplWLm/8jAJAjUrYnecoMWhrBIBGiMou8/lCCBmPDueOY3OoLY0PLyrg/jye/1L9NDy7v98QBYycaz+MVDbcAEA+jsutfEFBo7ADkPo2+Qg4CnsaIHwYo9GF6/r6LiucNBwlXiTuMQD45+6eHzKeISCA6IwmtWSo+305hTk/khwwrjFzo5IQEINMzYK5qeX75KjNrQXmpmEMAVrkxZyU5q2K2hbCbgaY0Sz4PezC65gTzai6Szhb0VrFJms05IBOISDdl0Bra/rnkhGIIaAYZO3reUlzr+6hELnEwrqQn+sUCCuuEdJEroZ5oQol51S0HpAQ/vwCCIxhxiDd9SoxZDO5Qu4GMLMoZYgw0omI5Nesq459ooZRR19HvJUFbG5RusG3WtM0LtnT58QwMUh1ad0oi1B6AZLl3fthzTLcH1NOp8KX8Q1HwEHsXvhcmpIS++gO87g1PD2z8YU0zHXZzuYcAdYG32r0HYXP8z/kX9q6AMmRywAAAABJRU5ErkJggg==",
+      "iconDisabled": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAA7EAAAOxAGVKw4bAAACe0lEQVR4nL2Xga3iMBBEg0QDtEALUAKUACVACdRACVAClAAlQAu0QAncf9Yfa7KxEzjdMRKKYxzP83rtOOOmrVfzHY1UcIDX7Xb7ivt8Pn8JQgDJ/Hw+Fx94Pp+t8mw2Sz/pfr+nK3Uq9+lwODTb7TZBjPvMozE6nU65br/fp+tut2vdD4m+6Ge9Xr/GtQafGEfzzWbTHI/Ht2BaAEPG1+s1hZhQLxaLjjnGyM2HpiUDyLBkLHPko5Z5aQpk7ObKG6/rRCAaq95H7Irm8b6UrK5WBErmaDKZNEOKkanlRxWApfG/FOGQVl0GeDwezXQ6TeV3Row8af9WGcDnZwgkGgOvAejZjwEICb/VatUB6ZPMWSUknEfyIwB0uVya5XKZ1/oQCKZEg/a/22uq9+VGuTRV6rOzEwqCkUQQH7WMEeaCQAIpQfVGwCGQQJgazweVZShQXb0+QknaVzIAc48he4EMBNIn7YSYMSWEFmgBUMf/ipJA1SYD8IdG6qEn1DSu3bs5og/tnHo39CkDQK4oMHJ/x/v8Aah77XCY8YvzHMPu6kyBzJAgPIylh+MOFw1riefKAIzMlxsQCJBaR32GKsclrLnv5EAJwkFKqyCC+XqPUYuq7gMOAaXvjKW23lksR2nUXs4AP+ez/Dr2RPtUbvKOWjngEMiX3r9WNQeAQA7y7uu5T7VBtCJAI5mVQCQlWDym8Xw8Dftm5P8Vk1AQKtdAMKadZ7qmK56M4wkZVQ+lbqwRRRAMAKBeIJj4zqlrPITWDqUjvtVKX0cydxCZ6duAeqB0BB86hqvf3wGNFIEEUTsVlwRUBI57gKYz1stcEZBGfKs131H+PP8Dg5PwhvseIkMAAAAASUVORK5CYII=",
+      "iconMouseOver": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAA7EAAAOxAGVKw4bAAACp0lEQVR4nL1Xi5HjIAwVM2ngWmBLICV4S/CWkC0hV8KlhEsJ2RLWJcQlLC1sCZyFJVsowp+ZvbwZYiDg9xCSDAcokeA5cFyRAtL9/vUU9uPxJbEIFpDJQ/diTviOot4D+PNQCWJAT88g6gv4e/uE97fXLOKwRK6JEf4udumDLNmmsr2CE7wCkIiDNWA3sSZvsb1JS+ED68TRjSZGU3tLELfFS1e2ZRLA5CYxk2cS1Y/k1hYwsSRnvxF9pQV6gzjDlSuW0OS6bTmrwGyBKjliQ3rQlqn5R02Av8P/Q2ss4KMrBQD6gGelWxPitrCz8TkLCGHIAb8BA3TEqhBFHKl4KjswWaC7DD9Dac6WkAUw+ZBbAOc2+0QUUdCkBJ1z0FzoZZOQyuyOCo4f5sIwF3guwFwPUMVDJmQR2RpaCCMKYiByzBOJtsy5uZ/rZ/WOUBHAIvICeUWX0ghTnQkj5Ql+yn4tinFTAnDvs/nz+FQIWQRnQk7T6Dec0q+4Uvo/pVJory1wAjKpGDhKJw+vtNvyhTmaApU/6wsgASkrn62Q5tyPRIUTirZMt/yBasVQZ0UR9ektyDiNUTSJQMjVMdirdYbThNrxDAgBoxWkCEQWUgvDJcJaCLN/SB/o+zhkQ/8gAoQQMwoqoSUJ1o5oRhjOIlBtAwvgP011BsSB5yEK4tGJzzGZ3V9HkvgOmxFhFyYBv4IWgaCN9DsEbMVDHhAiMmch5CfuK/aHbbbAUL5JBMIWQpA5QpPo07DMC8ZJubQAiYA1IZ4uNlGsip1Pn4z1CRlRO5SyCIZpkRsL4PxAq5a3I37qEKwcSh3e1fLt6FrejlhMIeQNr2ZO3A0w/dL3YcMxHHGFfCvK6tkCWQTe2VbBsZ/JOmpU5lWSEJPjj9wCRxfGZ2Bynn+y0SBFoswY6AAAAABJRU5ErkJggg==",
+      "weapons": [
+        44
+      ],
+      "id": 21100004,
+      "soundPath": "Skill.img/21100004",
+      "description": {
+        "id": 21100004,
+        "desc": "폴암에 투기를 모아 앞쪽의 적을 향해 던진다. 콤보 카운트가 30 이상 모였을 때만 사용할 수 있다.\\n[발동 커맨드 : ↓→ + 공격키]",
+        "name": "콤보 스매쉬",
+        "bookName": "",
+        "detail": "데미지 #damage%, 최대 #mobCount마리 공격"
+      },
+      "requiredSkillLevels": {
+        "21000000": 1
+      },
+      "levelProperties": [
+        {
+          "damage": "320",
+          "hs": "h1",
+          "mobCount": "4",
+          "range": "450"
+        },
+        {
+          "damage": "340",
+          "hs": "h2",
+          "mobCount": "4",
+          "range": "450"
+        },
+        {
+          "damage": "360",
+          "hs": "h3",
+          "mobCount": "4",
+          "range": "450"
+        },
+        {
+          "damage": "380",
+          "hs": "h4",
+          "mobCount": "4",
+          "range": "450"
+        },
+        {
+          "damage": "400",
+          "hs": "h5",
+          "mobCount": "5",
+          "range": "450"
+        },
+        {
+          "damage": "420",
+          "hs": "h6",
+          "mobCount": "5",
+          "range": "450"
+        },
+        {
+          "damage": "440",
+          "hs": "h7",
+          "mobCount": "5",
+          "range": "450"
+        },
+        {
+          "damage": "460",
+          "hs": "h8",
+          "mobCount": "6",
+          "range": "450"
+        },
+        {
+          "damage": "480",
+          "hs": "h9",
+          "mobCount": "6",
+          "range": "450"
+        },
+        {
+          "damage": "500",
+          "hs": "h10",
+          "mobCount": "6",
+          "range": "450"
+        },
+        {
+          "damage": "520",
+          "hs": "h11",
+          "mobCount": "7",
+          "range": "450"
+        },
+        {
+          "damage": "540",
+          "hs": "h12",
+          "mobCount": "7",
+          "range": "450"
+        },
+        {
+          "damage": "560",
+          "hs": "h13",
+          "mobCount": "7",
+          "range": "450"
+        },
+        {
+          "damage": "580",
+          "hs": "h14",
+          "mobCount": "8",
+          "range": "450"
+        },
+        {
+          "damage": "600",
+          "hs": "h15",
+          "mobCount": "8",
+          "range": "450"
+        },
+        {
+          "damage": "620",
+          "hs": "h16",
+          "mobCount": "8",
+          "range": "450"
+        },
+        {
+          "damage": "640",
+          "hs": "h17",
+          "mobCount": "9",
+          "range": "450"
+        },
+        {
+          "damage": "660",
+          "hs": "h18",
+          "mobCount": "9",
+          "range": "450"
+        },
+        {
+          "damage": "680",
+          "hs": "h19",
+          "mobCount": "9",
+          "range": "450"
+        },
+        {
+          "damage": "700",
+          "hs": "h20",
+          "mobCount": "10",
+          "range": "450"
+        }
+      ]
+    },
+    {
+      "masterLevel": 20,
+      "icon": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAA7EAAAOxAGVKw4bAAADwklEQVR4nL1X0ZEqIRDEKhMgBV4IGMK+EDQEDeEuhDMEDUFDuA3BDeGRAiH46NlpdhbxPm+qrEUWpnuaYWC3bm1P9zu2YcMSeD4e/34Ffbf78yQJEhDwGIPL0+RS+eFJ8zHKM5Qn2zA7xlrS/tZH0LmXy82dTgchsbXgdSCcqIN4PLrpepV+OA46pgVnnwW3cwmO9hGB+Js7HA7PugSY4M0gp//hYLhc3Hg6rUi01oLbOS1J27d99zIoGKxLQpeDSrTgmEOzYy34igBf9gbR2qjaZSB4z9753fYGgX0wg7GWPxHrgWEOyNKgUOwQb+uAS+Pd+eDrTmBENgH5vzWbiACjYkho8QnfPsw+UuookJPLKVeWEwiYqJJRpGdQrt3C8DFTVvVC8WK4LznQgPfMJlOrAN5xqabO/JpjwAip9lcC6T7K0zfZTaOcAEm6xm30wS07pjWbuBmuh2FNgA7hAO2rbiOA0iFJ4NkSZNJZcCYhFDlqUSLO2OYAs58kPh6P6sROFBKff13cf9V5IIO+4fK9UgRm/YjSVK8lQBBZw9LmfmdEdhsOX9+VhIy/f0ofLZslgi+qhb4aqPdrAlZurvNoJvshrLahj0NNRLQteEqjy1QTO6n4YwK35XlZggBGcSGhWV3JlYghGotJ3H9UmdGmCfg01uVYqLkKLli5JVAKRNYNet7t5Mn1o+wS0f1cAXO669vj+p0hZP2RPLDK5DWBnjFxbGbnPLoSoIvDGmQaz/Ku0H6Z/5N1CWDNRpWXWS9tVSEnBTLn8tynwBxflqEGoQn+loCsjcgyb6ujHqmyvRR4PBfHHs6K4+vfBbC02YcxdbwQCdXXj6ehbDPNA8lcM1gcIUcV/J1ZEkwyBkef9VrXK0TyLCogWZA4SEKR0KcFoKNCbRfQ4UPHSFRBlhC+IrPfzedOVwEhoMdldMsFg8VG5C0AmUe1qiGFJ37N+1yjR5FilYwadRj2Rq9pTUDAQ5AKxVzAukE6KDHEBaxWM5NUrKIgSKuRa/QSpKrwooBNEDKV8uzW+5jFyV7RbXbL2cHSq2NsQbPyvyhQB6kDuZiW52DuipTVZjVrP99HE1BoMl+K0BzeK4H2QwJXKPYzEgtO58kthxm/BeoFBBFnb4DX9pKENIDj9sJ+OXK1qFRwXc/gYiXxGlCco42tAguBDb7VHiXR+Mpez9riYYHpLJcrVgjl2NkP9Wa1IiK+FkXu9wmfZni1oQKFxO55u92WWd67niUUkJpHnbvjm3lSmMZ5PMGpAG2DbzX3O1Y/z/8D5nvqTkSXjyMAAAAASUVORK5CYII=",
+      "iconDisabled": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAC+0lEQVR4nL2X0W3rMAxFHSALdIWukI7QFdIR0hGaEZIRkhHaFTpCskJX6Ah5PQaOcUPTD/0qASeyJPJeUqQkr4d7uQ1/IysbSeB2uVz+BP3p6ekmCQmM4JvNZrher8PX19f4KI+Pj9M/cxTmdqJutaGd0+k0vL6+jiTWCY4kAAaen5+Hz8/PUVmDEk1J8p2u4MzjeXh4GF5eXm7TEqCcJDCAEgbe3t6G4/F4R6JKBU+dSjKdXC8NJtjHx8eMhMthJCo4Ohn+DvyOgIPdJKV6VZdB8KUIdXbX3STYZ+i22+1/iXVg6EA2yamfxOs+MK45CWIl6JEhlliXC4yZC4AZMQSb2jbHZgS+v7/HR4BkmoB41wmRqyWsjYxoG4EK3kkmU53DmEvV6Zu4YswIJNOu3DKcjNUomPWWbUc+nfN9IsCmoQHaGgRUg5Lgv1aASZfgEmaum5I4sxww+yXx/v4+GaFfjwHY7/fTu0tC3+FwmEUk7WT0ZgQEwRgErHc9yjIESBL0o5vglqF2BcP7dPSOQA03SqlM+egxknlSM1wnkowJXLfniQAADEiCyZloeJwEdrvd5AntJACxjEg6CAZYVsMdATt/Tqnx3/Uz7Mj5fJ4ATUSJ5liK9iTfEujExMnMxrsOiL5aurkVL0lLAI8Mr1mPGIWljUbJ+ZLIzG8JEB7CYnIBTCJleaVh2/bbV+cTbm1l8s0IsJ6uDW2VEjij0EmSSMnstxrajQiBAG0ShyRE0YRJz3/T1ntseQ0To42ASnnhcNslJwyvtW40rHVABPfdDQybbsPtEiBZo94HiQCRyMuEu1k9opMUoufaZbzmwWwJEJlaCVnHjuUVPQ8mCPsueG5oi8dxSr1EdBdRolPv/5lcqZtiHrQE0hOMWQWC52GVd33Eue4heQHhqcAzAvV8xyCK6aWbiuDVO3QkksTzJO0isOJbLb8L83pWQRJYY9mXBNKeJGgToZ9PM4ZWRmAkkYfPktRL528FYMkJzk/mwIpvteFvZPo8/wfC4fF+us2LJAAAAABJRU5ErkJggg==",
+      "iconMouseOver": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAA7EAAAOxAGVKw4bAAADrklEQVR4nL1X7XHiMBCVZ2iAK0GU4JRgSiAlmBJMCaQEXEIoAZcQl3AuIZTA6a30rNUicv+yM8SOPva9/ZS8caU83O9IwxdN4PH19fdX0N/edg+SIAEBb1vv3Hx1bprij9J1+dke8jjW1oR7rY6k5/J5c8f3vZDYFOAQDQAF57Nzp1PcTIVYY8E5psH1XhoR1vVteCYSOQTYTHA8oQCboOAWQrPflSSsWHC9x5JURm5eTmqwj+MzCYaDnrDg2KPdXwEvCXCysmgVa5UNA8Ffeaiid1NdBPbadcPlZ2I1MOyZdiU57hfi2woByPXDOe9zJdAiupjEarmAOeYCwOgxCHRSN+aWqUJgWeIvASzz4ry2gALragLPkfiQVIqOqfSoq3nAgFdFJ5NdgzmGqrafiUsM1xoC45gV1cqN7jwnZdYLzHqWbY28Nq6/GAJoGlQQ3pePRAigVEgSeNoKACG9lntdCsO5W3XHQWcIMPsTCf/9yEowTosBcAxtvP/M+0AGYzd1liVdhR56ALqekpAg3TUyZb3TIl2Gl0cmgfHxPY5RWIaDy4lJL9NQfzAEtLtTnBEGz80DLHWZxGHIig9DCX4PC/en7P6hzwls2nMmgPrEBEmExV4nGiwWILbqwHI+5ncKwFHvKRzeKSG4z6MlgVQiy594X1jjB6GLp1MGXEZOlnOakNbHE1ewLIGaMHGKsgrW3e+hj5gyvMMbIKTA9zv3P6kSQMzWMmTWQ+gFWN4GAr3atHrD5fUIQyIheVBpUGUZIgSpCfnbZ6wGKCPw2MSgtuH/ucla8I6xqYlruF6I+KyraMeWALI35YFkrmT7KStC52wT+CvpEjGQmNV40LXM784Dn9Xw1AdYXssiyYLEkSSEC33KGIDTC53yAq3Hsl6NL15CKLqQgMz+JbMrPQBJ5SgnGMbYdtFsAC4A19SYHnnvNri5P2Tr0aRSlxRwWF70i9px7IOPtz7nQoibuA6euCgwdjN7RGOuzyFaLWftC9GiM1RCAFmZHsUTRR3zMNFXdH0whZAhh9b1PKZXVjo5XvUBKkxZK8ljL6KS1foKnowIY8UFxGa+bxNGLQTaEihDSyWAvnDYuz5EjlqXrD2WF5DtnIGNPCchBeDYrK/bvGQSnPEkEZBg6WriTuWKIQICDb7V5OuIxauvZ9aFGpjKsPTQx991dE8iunBR7SQHxvmOryLMNPSAkMA3W5T2pcviIXKP73Pl7ud/uLrPcR/B8UfnQJM+GH9D1j7+D7qeF29TyX6CAAAAAElFTkSuQmCC",
+      "weapons": [
+        44
+      ],
+      "id": 21100005,
+      "soundPath": "Skill.img/21100005",
+      "description": {
+        "id": 21100005,
+        "desc": "적을 공격하는 데미지의 일부 만큼 HP를 회복시켜주는 버프를 사용한다. 콤보 카운트가 30 이상 모였을 때만 사용할 수 있다.\\n[발동 커맨드 : ↓↓ + 공격키]",
+        "name": "콤보 드레인",
+        "bookName": "",
+        "detail": "지속시간 #time초, 데미지의 #x% 만큼 HP 회복"
+      },
+      "requiredSkillLevels": {
+        "21000000": 1
+      },
+      "levelProperties": [
+        {
+          "hs": "h1",
+          "time": "44",
+          "x": "1"
+        },
+        {
+          "hs": "h2",
+          "time": "48",
+          "x": "1"
+        },
+        {
+          "hs": "h3",
+          "time": "52",
+          "x": "1"
+        },
+        {
+          "hs": "h4",
+          "time": "56",
+          "x": "1"
+        },
+        {
+          "hs": "h5",
+          "time": "60",
+          "x": "1"
+        },
+        {
+          "hs": "h6",
+          "time": "64",
+          "x": "2"
+        },
+        {
+          "hs": "h7",
+          "time": "68",
+          "x": "2"
+        },
+        {
+          "hs": "h8",
+          "time": "72",
+          "x": "2"
+        },
+        {
+          "hs": "h9",
+          "time": "76",
+          "x": "2"
+        },
+        {
+          "hs": "h10",
+          "time": "80",
+          "x": "2"
+        },
+        {
+          "hs": "h11",
+          "time": "84",
+          "x": "3"
+        },
+        {
+          "hs": "h12",
+          "time": "88",
+          "x": "3"
+        },
+        {
+          "hs": "h13",
+          "time": "92",
+          "x": "3"
+        },
+        {
+          "hs": "h14",
+          "time": "96",
+          "x": "3"
+        },
+        {
+          "hs": "h15",
+          "time": "100",
+          "x": "3"
+        },
+        {
+          "hs": "h16",
+          "time": "104",
+          "x": "4"
+        },
+        {
+          "hs": "h17",
+          "time": "108",
+          "x": "4"
+        },
+        {
+          "hs": "h18",
+          "time": "112",
+          "x": "4"
+        },
+        {
+          "hs": "h19",
+          "time": "116",
+          "x": "4"
+        },
+        {
+          "hs": "h20",
+          "time": "120",
+          "x": "4"
+        }
+      ]
+    },
+    {
+      "masterLevel": 20,
+      "icon": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAA7EAAAOxAGVKw4bAAADN0lEQVR4nL1Xi42rMBDcSGmAFvxKgBJogZSQlEBKICWEEqCESwmhhOcWUkLO4zC8ZTEhuifdSHcQWO+M92ObvczxlN/BjjdawPN+//t+mMvi5fEQGfxDjnkm7fCQPDzPstEmPN9CUfx5UgQFRPI8d28H+sDsRwLvvWRlGa6D5JmLolwQ4jZ8ANdrJ6fTIYrYkzwLg0GwnHQ2kRP94OV6LKU4nOXeNXJqb1KNxLBLjdE4HqsQsU4Oh8NzVgPehM8ZUX4jvHi/Nca5bPbbFmGcHYAZ6cEcaGefjIIh1T4tFgIAEMAhYcW8A+1ImvL3VgDIYIxBhB6sZw+Suj7OoqDt9PhqpThnAmL+1EzhGIBzi8NlOSNNmhpr8z8TgMpNVS3zrIFZa3hXLWyaYHO+tAt/LtsoQoBp0EWGcN/CXyqUmFlVVXECiALsQG6LM4X9KGu1ZwnoLoMjCBna8+J9fmwm8neeLM8UAZ17XcGMQjOGHeT3+33mZAj2YWWTW95F8ss4e+1Pd5KuhSiAokjMYmJeEd725sX3S/I4++B8XF7FVU20t0XIDrEtHQVgY8HabokxGNUOxdhwzr1soipfBC4vpavLVSFlpgRgV8PGYo11Kn4CjKevhe++/ycAWyp2NWts2+0n+CgCCC+2VL60QtDnSBPyWxTFrA6GMUrMfx9qBf78cJPLkK4B4BEmPAnA2oBC5MuUkMlR9hKBoiNAzjZE2HUXWGIANcXs7vXDONsw02rsd00eF5dApElZ+TESoT2LsPA14ZneHzT5+lIcq9atLkYkT7Ugng2qWCGoUdGx4FI8zAQY6D0/rukjORcc3CMNBCOBK+8hInVWSEdA1o9PmpxgIeqrxpQaV1p3syPbIgL20BGX4dH5SeUfGBJrBG1YoHYb55FNI3kkS51gUus/r9eVnNMH/X18JNPGFXJpQjyzNZEhdCGuHceSAmy/At3XV7wihKiJulmekC7ncyS1IWZbfyQg1af6jM/3VfkqLlsHfJ8asynAHpVSQnSn6JbUQrSfLZ8UsMO3GhzleS7/g08IgbbtWTs7RiCIKJ5d18kW6rqettK1+y2QHP90DezwrSa/g+nz/Bv7VU1lexZXswAAAABJRU5ErkJggg==",
+      "iconDisabled": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAA7EAAAOxAGVKw4bAAACjklEQVR4nL1X7Y3CMBQLEguwAivACDACjAAjwAgwAowAI8AIsAIrMELvHMmVa17aiB9Yumtp8mLnfeRjnLpo0m8w4osKaB6Px0/Y5/N5QxEUkMlns1mv4ev1Su/3O7/f7/e02+3S8XhMi8Uif5tMJmk6nQ4KOJ1OabvdZhFjksMYBA4OqG0kXy6X6Xa7dUSgX2Sj2Gw2mW+9XjedHODsCBfl7Q60D9mgXeFJmGcHYEZqTEOffeQFJ9UxHR8CAMaWcDF90BwpjdcrAGToDCNCjXX2US5oP7WPZv8hAG7WmWJgAIM7ohkpaWTr8e8IQOZGWcs4l4ho630Oh0Pa7/cf43mZhjnAMGiSwd3P57PoSpQWJgBx6AdyT84IrYBSzRJwHxYqCNEEU9Ek70tY52kFqJES0AtwKds8JzhjVgu9p+NpJWkudEJAYsaYcYV7OfMoIeEZxhxE6O9JyKT1km4FsKSUmDGEYhhGro/EgICiSkKYjK0A1rN2riHsg3rMx75er10BGjd29nL7BtUeYOlpZxqjM0uQZUngO8D44zf74y/KAYDV0ElCNkZClFSrQsnhMbhdvenEQFgF/IgE0oQjOUtNSXW1Y5Xgm+4PSv7VUgzoyuagOBdWAmNPm3Ap1l2Os1Qv+P7APnjqe3RWKHqgNHslJ/wwUrsRkUc3pN4jmQ7uA6ogFUsBtPfxq45k0QkmWv/5LMWcY/jpuVcADdmZtV9CydUqqnQcCwVE9YpzPAAXghCbjeN8PmdSdzHLukpAVKd6xmf7arXKT88Dtkc2gwKGbjS+TmhJqhAdp+aWBAEj3NVqrmZDqCEEEK7/qxleR/RAFnG5XAaNEX9upaX3IZAc/zQHRrirpd+gvZ7/AbxvN/91GROIAAAAAElFTkSuQmCC",
+      "iconMouseOver": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAC+ElEQVR4nL1X4ZGyQAxdZmxAS5ASsAQsAUvQEu5K0BKkBC1BSpASpASvBL59C48vhLA49+PejMKw2byXbLIsKzdG6/4GCW+kgPb5fMWnZdtwqRvnysq559G5XencMR+GusEF7HZpSxEUEMizwYuNOuIfzzF9yQdwvT3c6bAPIlYkx+zaMM4EOcHoN4e7e9+KIQu0s+ZIHAtv3IsY1YCODsHUkXENZiE2RydIF2GILqjMx5M5UUdvZqGZ96mxcgZYXIQWEwPtSGr5iwoAGYwxiZCTZfQXT/Z1HmdB2sn5VvQTAWH9RKRwDMC5RmpEJEmtuVaDDAJQuVbVcp0lELVEs53anL3N9/f4GXlMARJcBllkSHflFRbZ1H7rIyuOhWt+nHt4baW3BbkuTgudgJk9QGLtf7knv3vD6pBMxvNbO5D/RPxoniEDcu1lBTML5z7tIG/b8Suj8qHv08SVrzaQX/ropT/ZSbIWVpKcxCwmrivSe/FjzWlKHqLfrt3j9Q4ittc22OsiZIfoll7FiDEZ1Y41/vK/k1sGCBoQ5IV7H928kLUQYBEDlw83nzlgPn1p3+VdCKAqbazb7Tf4KANskzkh6PPKR4P1TZJxHaAAgX26CeNYzhxFVt1D3Vg1EFALAdwBY0J4v193IlB0BMjZhki77IIJMfmkAD4MwnohLEySo79P6f/+B2lX+ZsuE749MXr1rSjfD5J8fiv2rFlkMyK51YJ4xmXohCVBxBz0YcXciuU7HxsQybsNZxPusQwEM4Er9wOIsM4Kdgbc/PFJkhMsRHmVoIh1cZv4k0e2SQb0oQPq6ZtrTUhBBG1YoPo1ziObhHkks04w1v7Pq+wICfqQx3cNswZGxq9piiV0ZghZiHPHMVOA7lfg2Udf991wMz5gDrs0kOoUy/1lUYDVp7JtOF70N7oOOG7NWRSQuTj0kU22pBSSqTlLgIAE32qffJot4RNCoLxX+CrCbcIMBBH4ZlsCbOAgdr8EkuNP1kDSfzD+BYa2+gcOXtccbCVP6gAAAABJRU5ErkJggg==",
+      "weapons": [],
+      "id": 21101003,
+      "soundPath": "Skill.img/21101003",
+      "description": {
+        "id": 21101003,
+        "desc": "일정 시간동안 몬스터에게 바디 어택이 가능하며, 일정 확률로 공격한 몬스터를 5초 동안 무력화시킨다.",
+        "name": "바디 프레셔",
+        "bookName": "",
+        "detail": "MP #mpCon 소비, 지속시간 #time초, 바디 어택 데미지 #damage%, #prop% 확률로 #x초간 무력화"
+      },
+      "levelProperties": [
+        {
+          "damage": "5",
+          "hs": "h1",
+          "mpCon": "40",
+          "prop": "21",
+          "time": "25",
+          "x": "5"
+        },
+        {
+          "damage": "10",
+          "hs": "h2",
+          "mpCon": "39",
+          "prop": "22",
+          "time": "30",
+          "x": "5"
+        },
+        {
+          "damage": "15",
+          "hs": "h3",
+          "mpCon": "38",
+          "prop": "23",
+          "time": "35",
+          "x": "5"
+        },
+        {
+          "damage": "20",
+          "hs": "h4",
+          "mpCon": "37",
+          "prop": "24",
+          "time": "40",
+          "x": "5"
+        },
+        {
+          "damage": "25",
+          "hs": "h5",
+          "mpCon": "36",
+          "prop": "25",
+          "time": "45",
+          "x": "5"
+        },
+        {
+          "damage": "30",
+          "hs": "h6",
+          "mpCon": "35",
+          "prop": "26",
+          "time": "50",
+          "x": "5"
+        },
+        {
+          "damage": "35",
+          "hs": "h7",
+          "mpCon": "34",
+          "prop": "27",
+          "time": "55",
+          "x": "5"
+        },
+        {
+          "damage": "40",
+          "hs": "h8",
+          "mpCon": "33",
+          "prop": "28",
+          "time": "60",
+          "x": "5"
+        },
+        {
+          "damage": "45",
+          "hs": "h9",
+          "mpCon": "32",
+          "prop": "29",
+          "time": "65",
+          "x": "5"
+        },
+        {
+          "damage": "50",
+          "hs": "h10",
+          "mpCon": "31",
+          "prop": "30",
+          "time": "70",
+          "x": "5"
+        },
+        {
+          "damage": "55",
+          "hs": "h11",
+          "mpCon": "30",
+          "prop": "31",
+          "time": "75",
+          "x": "5"
+        },
+        {
+          "damage": "60",
+          "hs": "h12",
+          "mpCon": "29",
+          "prop": "32",
+          "time": "80",
+          "x": "5"
+        },
+        {
+          "damage": "65",
+          "hs": "h13",
+          "mpCon": "28",
+          "prop": "33",
+          "time": "85",
+          "x": "5"
+        },
+        {
+          "damage": "70",
+          "hs": "h14",
+          "mpCon": "27",
+          "prop": "34",
+          "time": "90",
+          "x": "5"
+        },
+        {
+          "damage": "75",
+          "hs": "h15",
+          "mpCon": "26",
+          "prop": "35",
+          "time": "95",
+          "x": "5"
+        },
+        {
+          "damage": "80",
+          "hs": "h16",
+          "mpCon": "25",
+          "prop": "36",
+          "time": "100",
+          "x": "5"
+        },
+        {
+          "damage": "85",
+          "hs": "h17",
+          "mpCon": "24",
+          "prop": "37",
+          "time": "105",
+          "x": "5"
+        },
+        {
+          "damage": "90",
+          "hs": "h18",
+          "mpCon": "23",
+          "prop": "38",
+          "time": "110",
+          "x": "5"
+        },
+        {
+          "damage": "95",
+          "hs": "h19",
+          "mpCon": "22",
+          "prop": "39",
+          "time": "115",
+          "x": "5"
+        },
+        {
+          "damage": "100",
+          "hs": "h20",
+          "mpCon": "20",
+          "prop": "40",
+          "time": "120",
+          "x": "5"
+        }
+      ]
+    }
+  ],
+  "id": 2110,
+  "description": {
+    "id": 2110,
+    "desc": "",
+    "name": "",
+    "shortDesc": "",
+    "bookName": "아란"
+  }
+}

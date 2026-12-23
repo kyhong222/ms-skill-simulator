@@ -51,6 +51,7 @@ ms-skill-simulator/
 │   ├── lib/
 │   │   └── gif2png.mjs              # GIF→PNG 변환 (무의존, 인벤 아이콘용)
 │   ├── gen-cygnus.mjs               # 시그너스 스킬북 생성 (maplestory.io GMS v72 API)
+│   ├── gen-aran.mjs                 # 아란 스킬북 생성 (maplestory.io GMS v77 API, 실패 시 v80)
 │   ├── gen-battlemage.mjs           # 배틀메이지 스킬북 생성 (원본 텍스트 + 인벤 아이콘)
 │   └── prepare-deploy.js            # (사용 안 함) 구 GitHub Pages 서브패스 배포용 잔재
 ├── src/
@@ -70,7 +71,7 @@ ms-skill-simulator/
 │   │   │   ├── ColorModeButton.tsx  # 시스템/라이트/다크 전환
 │   │   │   └── useDismiss.ts        # 드롭다운 바깥 클릭/ESC 닫기
 │   │   ├── JobSelector/
-│   │   │   └── JobSelector.tsx      # 직업 선택 화면 (5개 그룹 × 12개 직업 + 시그너스 5개 + 레지스탕스 1개, 패치 노트)
+│   │   │   └── JobSelector.tsx      # 직업 선택 화면 (5개 그룹 × 12개 직업 + 시그너스 5개 + 영웅 1개 + 레지스탕스 1개, 패치 노트)
 │   │   └── SkillTree/
 │   │       ├── SkillTree.tsx        # 스킬 트리 본문 (렌더링 전용, tree prop 수신)
 │   │       ├── useSkillTree.ts      # 스킬 트리 상태·포인트 계산·데이터 로딩 (SSOT, SkillTreePage에서 호출)
@@ -88,13 +89,14 @@ ms-skill-simulator/
 │   │   ├── cloud/                   # Supabase 클라이언트, 쿠키 세션, 동기화 엔진, 문의 데이터 접근
 │   │   ├── skillTreeStorage.ts      # 스킬 트리 localStorage 접근 (게스트/계정 분리)
 │   │   ├── jobs.ts                  # 직업 목록, 선택 가능 직업, 그룹화, 하위 직업 매핑
-│   │   └── skillbooks/             # 60개 JSON 파일 (직업별 스킬 데이터, Base64 아이콘 포함)
+│   │   └── skillbooks/             # 64개 JSON 파일 (직업별 스킬 데이터, Base64 아이콘 포함)
 │   │       ├── 100.json ~ 132.json  # 전사 계열
 │   │       ├── 200.json ~ 232.json  # 마법사 계열
 │   │       ├── 300.json ~ 322.json  # 궁수 계열
 │   │       ├── 400.json ~ 422.json  # 도적 계열
 │   │       ├── 500.json ~ 522.json  # 해적 계열
 │   │       ├── 1100.json ~ 1511.json # 시그너스 (1~3차)
+│   │       ├── 2100.json ~ 2112.json # 영웅 아란 (1~4차)
 │   │       └── 3200.json ~ 3212.json # 레지스탕스 배틀메이지 (1~4차)
 │   ├── pages/
 │   │   ├── SkillSimulatorPage.tsx   # 직업 선택 페이지 (라우트: /)
@@ -149,8 +151,8 @@ SkillToolTip (레벨별 속성 치환 → SkillToolTipPostfix로 후처리)
 ```
 
 ### 반응형 레이아웃 (Tailwind `md` = 768px 기준)
-- **직업 선택**: 모바일은 그룹 블록 2열 그리드 (`grid grid-cols-2 md:flex`), 시그너스는
-  `md:hidden` 제목을 붙인 별도 섹션. 데스크톱은 가로 스크롤 없이 화면 폭에 맞춘 5열 (`md:flex-1 md:max-w-[160px]`)
+- **직업 선택**: 모바일은 그룹 블록 2열 그리드 (`grid grid-cols-2 md:flex`), 시그너스·영웅·레지스탕스는
+  `md:hidden` 제목을 붙인 별도 섹션 (`extraSections` 배열로 렌더링, 각 직업은 대응 모험가 열에 배치). 데스크톱은 가로 스크롤 없이 화면 폭에 맞춘 5열 (`md:flex-1 md:max-w-[160px]`)
 - **패치 노트**: 모바일 기본 접힘 (`isPatchOpen` + `hidden md:block`), 데스크톱은 항상 표시
 - **브랜치 배치**: 모바일 세로 (`flex-col`) / `md` 2열 (`md:grid-cols-2`) / `xl` 가로 4열 — `SkillTree.tsx`
 - **브랜치 접기**: `SkillBranch`의 `isCollapsed` state. 헤더 전체가 토글 버튼이며,
@@ -183,6 +185,7 @@ SkillToolTip (레벨별 속성 치환 → SkillToolTipPostfix로 후처리)
 |---|---|---|---|
 | 모험가 | `1xx~5xx.json` | maplestory.io GMS API | 초기 수기 반영, 이후 패치는 직접 수정 |
 | 시그너스 | `11xx~15xx.json` | maplestory.io GMS v72 API | `scripts/gen-cygnus.mjs` |
+| 아란 | `21xx.json` | maplestory.io GMS v77 API(실패 시 v80) + detail 직접 작성 | `scripts/gen-aran.mjs` |
 | 배틀메이지 | `32xx.json` | 메이플랜드 인게임 수치(미확보분은 KMST T1.2.137 원문) + 인벤 아이콘 | `scripts/gen-battlemage.mjs` |
 
 **배틀메이지 스킬 포인트** — 레지스탕스는 10레벨 1차 전직 시 SP를 **5** 받는다(다른 직업군은 1).
@@ -199,6 +202,16 @@ SkillToolTip (레벨별 속성 치환 → SkillToolTipPostfix로 후처리)
   - `branchSp` 있음: 증가 상한 = 차수 잔여 포인트, 활성화 = `total > 0`, 감소 항상 허용, 헤더는 `잔여 포인트 / 총 포인트`
 - 상단 바는 전 차수 합계. 스킬코드 적용은 차수별 예산으로 채우고(한 차수가 부족하면 그 스킬만 건너뜀),
   스킬 로그는 `skillBranchIndex`(스킬 ID → 차수)로 스킬이 속한 차수에 분류한다
+
+**아란 파이프라인** — `scripts/gen-aran.mjs`. 스킬 포인트는 모험가와 같은 공유형(전사, jobLevel 10)이라 계산 로직 변경은 없다.
+- GMS v77 스킬북을 받고, 실패한 것만 v80으로 다시 받는다. 둘 다 실패하면 아무 파일도 쓰지 않고 종료
+- API에 레벨별 문장이 없어 detail은 `AUTHORED`에 전부 직접 쓴다. 문장 형식은 출시 직전 KMS 아란 툴팁 정리글
+  (출시 전 스킬명이라 설명·키 구조로 대응), 숫자는 API 값. 파이널 토스만 원문이 없어 API 설명으로 작성
+- 풀 스윙·오버 스윙은 자기 수치가 없고 "(hidden) … - 더블/트리플 스윙" 숨김 스킬 4개에 있다.
+  숨김 스킬은 목록에서 빼고 수치를 `ds*`/`ts*` 키(예: `dsDamage`, `tsMpCon`)로 본 스킬에 합친다
+- desc는 `[마스터 레벨]`·`필요 스킬` 줄과 `#c` 마크업만 지우고 `[발동 커맨드 : …]` 줄은 남긴다
+- 생성 전 검증: 전 레벨(1~마스터)에서 detail의 `#키`가 모두 치환되는지, 키 접두사 충돌이 없는지 확인하고, 하나라도 어긋나면 쓰지 않는다
+- 하이 디펜스·콤보 배리어의 `x`(995→850, 916→800)는 `SkillToolTipPostfix`에서 아킬레스와 같은 `(1000-x)/10` %로 변환
 
 **배틀메이지 파이프라인** — maplestory.io에 해당 버전이 없어 다른 경로를 쓴다.
 - 수치·스킬명·설명·마스터레벨·선행스킬의 단일 출처는 `scripts/data/battlemage-mapleland.txt`
@@ -271,7 +284,7 @@ interface ILevelProperties {
 
 ### 데이터 관계
 ```
-직업 선택 (selectableJobs: 18개 — 모험가 12 + 시그너스 5 + 배틀메이지 1)
+직업 선택 (selectableJobs: 19개 — 모험가 12 + 시그너스 5 + 아란 1 + 배틀메이지 1)
     ↓ subJobs[jobId]
 4개의 스킬북 JSON 동적 로딩
     ↓
