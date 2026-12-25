@@ -150,163 +150,163 @@
       },
       "levelProperties": [
         {
-          "damage": "142",
+          "damage": "193",
           "hs": "h1",
           "lt": "Point [ X=-180, Y=-140 ]",
           "mobCount": "12",
-          "mpCon": "6",
+          "mpCon": "4",
           "rb": "Point [ X=10, Y=10 ]"
         },
         {
-          "damage": "144",
+          "damage": "196",
           "hs": "h2",
           "lt": "Point [ X=-180, Y=-140 ]",
           "mobCount": "12",
-          "mpCon": "6",
+          "mpCon": "4",
           "rb": "Point [ X=10, Y=10 ]"
         },
         {
-          "damage": "146",
+          "damage": "199",
           "hs": "h3",
           "lt": "Point [ X=-180, Y=-140 ]",
           "mobCount": "12",
-          "mpCon": "6",
+          "mpCon": "4",
           "rb": "Point [ X=10, Y=10 ]"
         },
         {
-          "damage": "148",
+          "damage": "202",
           "hs": "h4",
           "lt": "Point [ X=-180, Y=-140 ]",
           "mobCount": "12",
-          "mpCon": "6",
+          "mpCon": "4",
           "rb": "Point [ X=10, Y=10 ]"
         },
         {
-          "damage": "150",
+          "damage": "205",
           "hs": "h5",
           "lt": "Point [ X=-180, Y=-140 ]",
           "mobCount": "12",
+          "mpCon": "4",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "208",
+          "hs": "h6",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "5",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "211",
+          "hs": "h7",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "5",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "214",
+          "hs": "h8",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "5",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "217",
+          "hs": "h9",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "5",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "220",
+          "hs": "h10",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
+          "mpCon": "5",
+          "rb": "Point [ X=10, Y=10 ]"
+        },
+        {
+          "damage": "223",
+          "hs": "h11",
+          "lt": "Point [ X=-180, Y=-140 ]",
+          "mobCount": "12",
           "mpCon": "6",
           "rb": "Point [ X=10, Y=10 ]"
         },
         {
-          "damage": "152",
-          "hs": "h6",
-          "lt": "Point [ X=-180, Y=-140 ]",
-          "mobCount": "12",
-          "mpCon": "8",
-          "rb": "Point [ X=10, Y=10 ]"
-        },
-        {
-          "damage": "154",
-          "hs": "h7",
-          "lt": "Point [ X=-180, Y=-140 ]",
-          "mobCount": "12",
-          "mpCon": "8",
-          "rb": "Point [ X=10, Y=10 ]"
-        },
-        {
-          "damage": "156",
-          "hs": "h8",
-          "lt": "Point [ X=-180, Y=-140 ]",
-          "mobCount": "12",
-          "mpCon": "8",
-          "rb": "Point [ X=10, Y=10 ]"
-        },
-        {
-          "damage": "158",
-          "hs": "h9",
-          "lt": "Point [ X=-180, Y=-140 ]",
-          "mobCount": "12",
-          "mpCon": "8",
-          "rb": "Point [ X=10, Y=10 ]"
-        },
-        {
-          "damage": "160",
-          "hs": "h10",
-          "lt": "Point [ X=-180, Y=-140 ]",
-          "mobCount": "12",
-          "mpCon": "8",
-          "rb": "Point [ X=10, Y=10 ]"
-        },
-        {
-          "damage": "162",
-          "hs": "h11",
-          "lt": "Point [ X=-180, Y=-140 ]",
-          "mobCount": "12",
-          "mpCon": "10",
-          "rb": "Point [ X=10, Y=10 ]"
-        },
-        {
-          "damage": "164",
+          "damage": "226",
           "hs": "h12",
           "lt": "Point [ X=-180, Y=-140 ]",
           "mobCount": "12",
-          "mpCon": "10",
+          "mpCon": "6",
           "rb": "Point [ X=10, Y=10 ]"
         },
         {
-          "damage": "166",
+          "damage": "229",
           "hs": "h13",
           "lt": "Point [ X=-180, Y=-140 ]",
           "mobCount": "12",
-          "mpCon": "10",
+          "mpCon": "6",
           "rb": "Point [ X=10, Y=10 ]"
         },
         {
-          "damage": "168",
+          "damage": "232",
           "hs": "h14",
           "lt": "Point [ X=-180, Y=-140 ]",
           "mobCount": "12",
-          "mpCon": "10",
+          "mpCon": "6",
           "rb": "Point [ X=10, Y=10 ]"
         },
         {
-          "damage": "170",
+          "damage": "235",
           "hs": "h15",
           "lt": "Point [ X=-180, Y=-140 ]",
           "mobCount": "12",
-          "mpCon": "10",
+          "mpCon": "6",
           "rb": "Point [ X=10, Y=10 ]"
         },
         {
-          "damage": "172",
+          "damage": "238",
           "hs": "h16",
           "lt": "Point [ X=-180, Y=-140 ]",
           "mobCount": "12",
-          "mpCon": "12",
+          "mpCon": "7",
           "rb": "Point [ X=10, Y=10 ]"
         },
         {
-          "damage": "174",
+          "damage": "241",
           "hs": "h17",
           "lt": "Point [ X=-180, Y=-140 ]",
           "mobCount": "12",
-          "mpCon": "12",
+          "mpCon": "7",
           "rb": "Point [ X=10, Y=10 ]"
         },
         {
-          "damage": "176",
+          "damage": "244",
           "hs": "h18",
           "lt": "Point [ X=-180, Y=-140 ]",
           "mobCount": "12",
-          "mpCon": "12",
+          "mpCon": "7",
           "rb": "Point [ X=10, Y=10 ]"
         },
         {
-          "damage": "178",
+          "damage": "247",
           "hs": "h19",
           "lt": "Point [ X=-180, Y=-140 ]",
           "mobCount": "12",
-          "mpCon": "12",
+          "mpCon": "7",
           "rb": "Point [ X=10, Y=10 ]"
         },
         {
-          "damage": "180",
+          "damage": "250",
           "hs": "h20",
           "lt": "Point [ X=-180, Y=-140 ]",
           "mobCount": "12",
-          "mpCon": "12",
+          "mpCon": "7",
           "rb": "Point [ X=10, Y=10 ]"
         }
       ]
@@ -761,7 +761,7 @@
         {
           "hs": "h5",
           "time": "60",
-          "x": "1"
+          "x": "2"
         },
         {
           "hs": "h6",
@@ -786,7 +786,7 @@
         {
           "hs": "h10",
           "time": "80",
-          "x": "2"
+          "x": "3"
         },
         {
           "hs": "h11",
@@ -811,7 +811,7 @@
         {
           "hs": "h15",
           "time": "100",
-          "x": "3"
+          "x": "4"
         },
         {
           "hs": "h16",
@@ -836,7 +836,7 @@
         {
           "hs": "h20",
           "time": "120",
-          "x": "4"
+          "x": "5"
         }
       ]
     },

@@ -29,6 +29,7 @@ const PATCH_NOTES = [
   "26.11.08  바이퍼 드래곤 스트라이크, 피스트 변경점 적용",
   "26.11.12  바이퍼 데몰리션 변경점 적용",
   "26.12.24  영웅 아란 스킬 추가",
+  "26.12.25  아란 스킬 수치 변경(트리플 스윙, 파이널 블로우, 콤보 템페스트 등)",
 ];
 
 export default function JobSelector({ onSelect }: { onSelect?: (job: IJob) => void }) {

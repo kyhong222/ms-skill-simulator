@@ -51,7 +51,7 @@ ms-skill-simulator/
 │   ├── lib/
 │   │   └── gif2png.mjs              # GIF→PNG 변환 (무의존, 인벤 아이콘용)
 │   ├── gen-cygnus.mjs               # 시그너스 스킬북 생성 (maplestory.io GMS v72 API)
-│   ├── gen-aran.mjs                 # 아란 스킬북 생성 (maplestory.io GMS v77 API, 실패 시 v80)
+│   ├── gen-aran.mjs                 # 아란 스킬북 생성 (maplestory.io 수치 GMS v83 + 한글 텍스트 v77)
 │   ├── gen-battlemage.mjs           # 배틀메이지 스킬북 생성 (원본 텍스트 + 인벤 아이콘)
 │   └── prepare-deploy.js            # (사용 안 함) 구 GitHub Pages 서브패스 배포용 잔재
 ├── src/
@@ -185,7 +185,7 @@ SkillToolTip (레벨별 속성 치환 → SkillToolTipPostfix로 후처리)
 |---|---|---|---|
 | 모험가 | `1xx~5xx.json` | maplestory.io GMS API | 초기 수기 반영, 이후 패치는 직접 수정 |
 | 시그너스 | `11xx~15xx.json` | maplestory.io GMS v72 API | `scripts/gen-cygnus.mjs` |
-| 아란 | `21xx.json` | maplestory.io GMS v77 API(실패 시 v80) + detail 직접 작성 | `scripts/gen-aran.mjs` |
+| 아란 | `21xx.json` | maplestory.io GMS v83 수치(실패 시 v80) + v77 한글 텍스트 + detail 직접 작성 | `scripts/gen-aran.mjs` |
 | 배틀메이지 | `32xx.json` | 메이플랜드 인게임 수치(미확보분은 KMST T1.2.137 원문) + 인벤 아이콘 | `scripts/gen-battlemage.mjs` |
 
 **배틀메이지 스킬 포인트** — 레지스탕스는 10레벨 1차 전직 시 SP를 **5** 받는다(다른 직업군은 1).
@@ -204,7 +204,7 @@ SkillToolTip (레벨별 속성 치환 → SkillToolTipPostfix로 후처리)
   스킬 로그는 `skillBranchIndex`(스킬 ID → 차수)로 스킬이 속한 차수에 분류한다
 
 **아란 파이프라인** — `scripts/gen-aran.mjs`. 스킬 포인트는 모험가와 같은 공유형(전사, jobLevel 10)이라 계산 로직 변경은 없다.
-- GMS v77 스킬북을 받고, 실패한 것만 v80으로 다시 받는다. 둘 다 실패하면 아무 파일도 쓰지 않고 종료
+- 레벨별 수치는 GMS v83(실패 시 수치가 동일한 v80), 스킬명·설명·마스터레벨·아이콘은 v77에서 받아 합친다. 한쪽이라도 받지 못하면 아무 파일도 쓰지 않고 종료
 - API에 레벨별 문장이 없어 detail은 `AUTHORED`에 전부 직접 쓴다. 문장 형식은 출시 직전 KMS 아란 툴팁 정리글
   (출시 전 스킬명이라 설명·키 구조로 대응), 숫자는 API 값. 파이널 토스만 원문이 없어 API 설명으로 작성
 - 풀 스윙·오버 스윙은 자기 수치가 없고 "(hidden) … - 더블/트리플 스윙" 숨김 스킬 4개에 있다.
