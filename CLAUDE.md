@@ -108,7 +108,7 @@ scripts/                             # 스킬북 JSON 생성 도구 (수동 실�
 ├── data/battlemage-t12137.txt       # KMST 원문 보존본 (참고용, 생성에 미사용)
 ├── lib/gif2png.mjs                  # GIF→PNG 변환 (무의존)
 ├── gen-cygnus.mjs                   # 시그너스 생성 (maplestory.io GMS v72)
-├── gen-aran.mjs                     # 아란 생성 (maplestory.io GMS v77, 실패 시 v80)
+├── gen-aran.mjs                     # 아란 생성 (maplestory.io 수치 GMS v83 + 한글 텍스트 v77)
 └── gen-battlemage.mjs               # 배틀메이지 생성 (원본 텍스트 + 인벤 아이콘)
 src/
 ├── components/
@@ -284,7 +284,9 @@ src/
   아란 21xx.json은 `scripts/gen-aran.mjs`로 만든다 — 직접 고치면 재생성 시 덮어써지므로 수정분은 스크립트에 반영할 것)
 
 ### 아란 데이터 (영웅)
-- `node scripts/gen-aran.mjs` — GMS v77을 받고, 실패한 스킬북만 v80으로 폴백. 둘 다 실패하거나 검증이 하나라도 어긋나면 파일을 쓰지 않는다
+- `node scripts/gen-aran.mjs` — 레벨별 수치는 GMS v83(실패 시 수치가 동일한 v80), 스킬명·설명·마스터레벨·아이콘은 v77. 받지 못하거나 검증이 하나라도 어긋나면 파일을 쓰지 않는다
+  - v83이 인게임과 더 가깝지만 텍스트가 영문이고 일부 4차 스킬 masterLevel이 10이라 수치만 쓴다
+  - v77 설명 속 숫자가 v83 수치와 다르면 `DESC_FIX`로 고친다 (현재 콤보 템페스트 타수만)
 - API에 레벨별 문장(detail)이 없어 `AUTHORED`에 전부 직접 작성. 형식은 출시 직전 KMS 툴팁 정리글을 따랐고 숫자는 API 값(출처는 스크립트 상단 주석)
 - 풀 스윙·오버 스윙은 수치가 "(hidden) … - 더블/트리플 스윙" 숨김 스킬에 있다 → 숨김 스킬은 빼고 `ds*`/`ts*` 키로 합친다
 - 하이 디펜스·콤보 배리어의 `x`(995→850 등)는 `SkillToolTipPostfix`가 아킬레스와 같은 `(1000-x)/10`으로 변환

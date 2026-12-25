@@ -2,7 +2,10 @@
 // 사용법: node scripts/gen-aran.mjs
 //
 // 출처
-//  - 수치·스킬명·설명·아이콘·선행스킬: maplestory.io GMS v77 (실패 시 v80으로 폴백, 그것도 실패하면 아무 파일도 쓰지 않고 중단)
+//  - 레벨별 수치(levelProperties): maplestory.io GMS v83 — 인게임과 가장 가까운 버전 (실패 시 수치가 동일한 v80으로 폴백)
+//  - 스킬명·설명·마스터레벨·아이콘·선행스킬: maplestory.io GMS v77
+//    v83은 텍스트가 영문이고, 일부 4차 스킬의 masterLevel이 10(레벨 정보는 30까지)이며, 일반 스킬에도 invisible이 붙어 있어 쓰지 않는다
+//  - 어느 한쪽이라도 받지 못하면 아무 파일도 쓰지 않고 중단
 //  - detail(레벨별 수치 문장) 형식: 출시 직전 KMS 아란 툴팁 정리글 (cafe.daum.net/speskaini/8F6H/12)
 //    글의 스킬명은 출시 전 이름(더블 어택, 폴암 콤보, 훨윈드, 어그레션, 이지스 실드 등)이라 설명·키 구조로 대응시켰고,
 //    숫자는 글이 아니라 API 값을 쓴다 (테스트 서버 시기라 일부 수치가 다름)
@@ -19,7 +22,8 @@ import { dirname, join } from "node:path";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OUT_DIR = join(ROOT, "src/data/skillbooks");
-const VERSIONS = [77, 80]; // 앞에서부터 시도
+const LEVEL_VERSIONS = [83, 80]; // 레벨별 수치 — 앞에서부터 시도
+const TEXT_VERSIONS = [77]; // 스킬명·설명 등 한글 텍스트
 const API = (ver, id) => `https://maplestory.io/api/gms/${ver}/job/${id}/skillbook`;
 const JOBS = [2100, 2110, 2111, 2112];
 
@@ -59,12 +63,17 @@ const AUTHORED = {
   21120001: "폴암 계열 무기의 숙련도 #mastery%, 물리공격력 #x 상승", // 하이 마스터리
   21120002: "더블 스윙 MP 소비량 #dsMpCon, 데미지 #dsDamage% #dsAttackCount번 공격, 트리플 스윙 MP 소비량 #tsMpCon, 데미지 #tsDamage% #tsAttackCount번 공격", // 오버 스윙
   21120004: "적에게 입는 데미지 #x% 감소", // 하이 디펜스 (x는 postfix 변환)
-  21120005: "MP #conMP 소비, 데미지 #damage%, #mobCount마리 공격", // 파이널 블로우
+  21120005: "MP #mpCon 소비, 데미지 #damage%, #mobCount마리 공격", // 파이널 블로우
   21120006: "보스 몬스터에게 데미지 #damage%로 #attackCount번 공격, 최대 #mobCount마리, 얼음화 지속시간 #time초", // 콤보 템페스트
   21120007: "지속시간 #time초, #x%의 데미지를 흡수", // 콤보 배리어 (x는 postfix 변환)
   21121000: "MP #mpCon 소비하여 #time초간 모든 스탯 #x% 향상", // 메이플 용사 (모험가 문구)
   21121003: "MP #mpCon 소비, #time초간 #prop%의 확률로 넉백되지 않음", // 프리즈 스탠딩
   21121008: "MP #mpCon 소비, 재사용 대기시간 #cooltime초", // 용사의 의지 (모험가 문구)
+};
+
+// 스킬ID → [원문, 교체]. v77 설명 속 숫자가 v83 수치와 어긋나는 것만 고친다
+const DESC_FIX = {
+  21120006: ["2번 연속으로", "4번 연속으로"], // 콤보 템페스트 (attackCount 2 → 4)
 };
 
 // desc 정리 (원문 줄바꿈은 리터럴 "\n" 두 글자로 들어 있고 툴팁이 줄바꿈으로 바꿔 보여준다)
@@ -91,9 +100,9 @@ function renderDetail(detail, props) {
   return out;
 }
 
-async function fetchSkillbook(id) {
+async function fetchSkillbook(id, versions) {
   const errors = [];
-  for (const ver of VERSIONS) {
+  for (const ver of versions) {
     try {
       const res = await fetch(API(ver, id));
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -105,6 +114,23 @@ async function fetchSkillbook(id) {
     }
   }
   throw new Error(`${id} 스킬북을 받지 못함 (${errors.join(" / ")})`);
+}
+
+// v77 스킬북의 레벨별 수치를 v83 것으로 교체 (숨김 스킬 포함)
+function applyLevels(textSb, levelSb, errors) {
+  const levelById = new Map(levelSb.skills.map((s) => [s.id, s]));
+  for (const s of levelSb.skills) {
+    if (!textSb.skills.some((t) => t.id === s.id)) errors.push(`${s.id}(${s.description?.name}) 한글 텍스트 없음`);
+  }
+  const skills = textSb.skills.map((s) => {
+    const level = levelById.get(s.id);
+    if (!level) {
+      errors.push(`${s.id}(${s.description?.name}) 레벨별 수치 없음`);
+      return s;
+    }
+    return { ...s, levelProperties: level.levelProperties };
+  });
+  return { ...textSb, skills };
 }
 
 function buildJob(sb, hiddenById, errors) {
@@ -166,6 +192,13 @@ function buildJob(sb, hiddenById, errors) {
       else if (renderDetail(detail, p).includes("#")) errors.push(`${s.id}(${name}) ${p.hs} 치환 후 # 잔존`);
     }
 
+    let desc = cleanDesc(s.description.desc);
+    if (DESC_FIX[s.id]) {
+      const [from, to] = DESC_FIX[s.id];
+      if (!desc.includes(from)) errors.push(`${s.id}(${name}) DESC_FIX 원문 없음: ${from}`);
+      desc = desc.replace(from, to);
+    }
+
     const out = {};
     out.masterLevel = s.masterLevel;
     out.icon = s.icon;
@@ -176,7 +209,7 @@ function buildJob(sb, hiddenById, errors) {
     out.soundPath = s.soundPath;
     out.description = {
       id: s.description.id,
-      desc: cleanDesc(s.description.desc),
+      desc,
       name,
       bookName: s.description.bookName ?? "",
       detail,
@@ -204,11 +237,13 @@ function buildJob(sb, hiddenById, errors) {
 }
 
 // 1) 전부 받은 뒤 2) 전부 검증하고 3) 문제가 없을 때만 쓴다 — 일부만 갱신된 상태를 남기지 않기 위함
+const errors = [];
 const fetched = {};
 for (const id of JOBS) {
-  const { ver, sb } = await fetchSkillbook(id);
-  if (ver !== VERSIONS[0]) console.log(`⚠ ${id}: v${VERSIONS[0]} 실패 → v${ver}로 폴백`);
-  fetched[id] = { ver, sb };
+  const text = await fetchSkillbook(id, TEXT_VERSIONS);
+  const level = await fetchSkillbook(id, LEVEL_VERSIONS);
+  if (level.ver !== LEVEL_VERSIONS[0]) console.log(`⚠ ${id}: v${LEVEL_VERSIONS[0]} 실패 → v${level.ver}로 폴백`);
+  fetched[id] = { ver: level.ver, sb: applyLevels(text.sb, level.sb, errors) };
 }
 
 const hiddenById = {};
@@ -216,7 +251,6 @@ for (const { sb } of Object.values(fetched)) {
   for (const s of sb.skills) if (HIDDEN_MERGE[s.id]) hiddenById[s.id] = s;
 }
 
-const errors = [];
 const outputs = {};
 for (const id of JOBS) outputs[id] = buildJob(fetched[id].sb, hiddenById, errors);
 
@@ -230,5 +264,5 @@ if (errors.length) {
 
 for (const id of JOBS) {
   writeFileSync(join(OUT_DIR, `${id}.json`), JSON.stringify(outputs[id], null, 2) + "\n", "utf8");
-  console.log(`✓ ${id}.json (GMS v${fetched[id].ver}) skills=${outputs[id].skills.length}`);
+  console.log(`✓ ${id}.json (수치 GMS v${fetched[id].ver}) skills=${outputs[id].skills.length}`);
 }
