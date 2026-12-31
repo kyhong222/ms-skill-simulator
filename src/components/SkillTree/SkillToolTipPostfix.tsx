@@ -7,7 +7,7 @@ export const SkillToolTipPostfix = (skill: IJobSkill, curLevel: number, key: str
     case "어드밴스드 콤보":
       return advancedComboPostfix(key, value);
     case "아킬레스":
-    case "하이 디펜스": // 아란 — 995 → 0.5% 감소
+    case "하이 디펜스": // 아란 — 945 → 5.5% 감소
     case "콤보 배리어": // 아란 — 916 → 8.4% 흡수
       return achillesPostfix(key, value);
     case "블로킹":

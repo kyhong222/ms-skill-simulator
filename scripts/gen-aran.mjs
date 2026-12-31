@@ -15,7 +15,8 @@
 //  - API는 detail을 주지 않으므로 AUTHORED로 전부 직접 작성한다
 //  - 풀 스윙·오버 스윙은 자기 수치가 없고 "(hidden) … - 더블/트리플 스윙" 숨김 스킬에 수치가 있다.
 //    숨김 스킬은 목록에서 빼고 수치를 ds*/ts* 키로 본 스킬에 합친다 (HIDDEN_MERGE)
-//  - 하이 디펜스·콤보 배리어의 x(995→850 등)는 SkillToolTipPostfix가 (1000-x)/10 %로 변환한다
+//  - 하이 디펜스·콤보 배리어의 x(945→800 등)는 SkillToolTipPostfix가 (1000-x)/10 %로 변환한다
+//  - 메이플랜드에서 따로 조정된 수치는 LEVEL_FIX로 덮어쓴다
 import { writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
@@ -74,6 +75,11 @@ const AUTHORED = {
 // 스킬ID → [원문, 교체]. v77 설명 속 숫자가 v83 수치와 어긋나는 것만 고친다
 const DESC_FIX = {
   21120006: ["2번 연속으로", "4번 연속으로"], // 콤보 템페스트 (attackCount 2 → 4)
+};
+
+// 스킬ID → (레벨) => 덮어쓸 수치. 메이플랜드가 v83 원본에서 조정한 스킬만 적는다
+const LEVEL_FIX = {
+  21120004: (lv) => ({ x: String(950 - 5 * lv) }), // 하이 디펜스: 데미지 감소 5 + 0.5*레벨 % (마스터 15 → 20%)
 };
 
 // desc 정리 (원문 줄바꿈은 리터럴 "\n" 두 글자로 들어 있고 툴팁이 줄바꿈으로 바꿔 보여준다)
@@ -166,6 +172,10 @@ function buildJob(sb, hiddenById, errors) {
         return merged;
       });
     }
+
+    // 메이플랜드 조정 수치 반영
+    const levelFix = LEVEL_FIX[s.id];
+    if (levelFix) levelProperties = levelProperties.map((p) => ({ ...p, ...levelFix(levelOf(p.hs)) }));
 
     const name = s.description.name;
     const detail = AUTHORED[s.id];
